@@ -1,0 +1,174 @@
+{
+  "strategy_id": "hybrid_alpha_delta",
+  "strategy_name": "Alpha-Delta 하이브리드",
+  "date": "20261127",
+  "selected_at": "2026-12-01 05:27:58",
+  "count": 5,
+  "candidates": [
+    {
+      "code": "084670",
+      "name": "동양고속",
+      "price": 36550,
+      "change_pct": 9.43,
+      "score": 65.0,
+      "score_detail": {
+        "alpha_score": 87.4,
+        "delta_score": 0.0,
+        "alpha_norm": 100.0,
+        "delta_norm": 0.0,
+        "alpha_weighted": 65.0,
+        "delta_weighted": 0.0,
+        "overlap_bonus": 0,
+        "source": [
+          "alpha"
+        ]
+      },
+      "rank": 1,
+      "market_cap": 0,
+      "volume": 2850090,
+      "trading_value": 104489962325,
+      "themes": [
+        {
+          "code": "591",
+          "name": "서울고속버스터미널 재개발 수혜"
+        },
+        {
+          "code": "592",
+          "name": "부동산 보유 자산주"
+        }
+      ]
+    },
+    {
+      "code": "073490",
+      "name": "LIG아큐버",
+      "price": 45200,
+      "change_pct": 14.72,
+      "score": 57.8,
+      "score_detail": {
+        "alpha_score": 77.7,
+        "delta_score": 0.0,
+        "alpha_norm": 88.9,
+        "delta_norm": 0.0,
+        "alpha_weighted": 57.8,
+        "delta_weighted": 0.0,
+        "overlap_bonus": 0,
+        "source": [
+          "alpha"
+        ]
+      },
+      "rank": 2,
+      "market_cap": 0,
+      "volume": 601006,
+      "trading_value": 26655119475,
+      "themes": [
+        {
+          "code": "373",
+          "name": "5G(5세대 이동통신)"
+        },
+        {
+          "code": "92",
+          "name": "통신장비"
+        }
+      ]
+    },
+    {
+      "code": "476060",
+      "name": "온코닉테라퓨틱스",
+      "price": 12050,
+      "change_pct": 13.04,
+      "score": 53.4,
+      "score_detail": {
+        "alpha_score": 71.8,
+        "delta_score": 0.0,
+        "alpha_norm": 82.2,
+        "delta_norm": 0.0,
+        "alpha_weighted": 53.4,
+        "delta_weighted": 0.0,
+        "overlap_bonus": 0,
+        "source": [
+          "alpha"
+        ]
+      },
+      "rank": 3,
+      "market_cap": 0,
+      "volume": 1585739,
+      "trading_value": 20206094205
+    },
+    {
+      "code": "196170",
+      "name": "알테오젠",
+      "price": 186300,
+      "change_pct": 9.4,
+      "score": 35.0,
+      "score_detail": {
+        "alpha_score": 0.0,
+        "delta_score": 82.9,
+        "alpha_norm": 0.0,
+        "delta_norm": 100.0,
+        "alpha_weighted": 0.0,
+        "delta_weighted": 35.0,
+        "overlap_bonus": 0,
+        "source": [
+          "delta"
+        ]
+      },
+      "rank": 4,
+      "market_cap": 12979536462900,
+      "volume": 718243,
+      "trading_value": 131141984350
+    },
+    {
+      "code": "000880",
+      "name": "한화",
+      "price": 72500,
+      "change_pct": 10.18,
+      "score": 34.3,
+      "score_detail": {
+        "alpha_score": 0.0,
+        "delta_score": 81.2,
+        "alpha_norm": 0.0,
+        "delta_norm": 97.9,
+        "alpha_weighted": 0.0,
+        "delta_weighted": 34.3,
+        "overlap_bonus": 0,
+        "source": [
+          "delta"
+        ]
+      },
+      "rank": 5,
+      "market_cap": 3866345032500,
+      "volume": 160002,
+      "trading_value": 11398378850,
+      "themes": [
+        {
+          "code": "191",
+          "name": "태양광에너지"
+        },
+        {
+          "code": "111",
+          "name": "지주사"
+        },
+        {
+          "code": "144",
+          "name": "방위산업/전쟁 및 테러"
+        },
+        {
+          "code": "200",
+          "name": "우주항공산업(누리호/인공위성 등)"
+        }
+      ]
+    }
+  ],
+  "params": {
+    "weight_alpha": 0.65,
+    "weight_delta": 0.35,
+    "overlap_bonus": 10.0,
+    "sub_top_n": 10,
+    "alpha_slot": 3,
+    "delta_slot": 2,
+    "score_normalization": "min-max per-strategy (0~100)",
+    "alpha_strategy": "momentum",
+    "delta_strategy": "theme_policy"
+  },
+  "simulation": null
+}
