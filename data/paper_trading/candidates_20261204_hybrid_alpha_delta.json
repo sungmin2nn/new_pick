@@ -1,0 +1,207 @@
+{
+  "strategy_id": "hybrid_alpha_delta",
+  "strategy_name": "Alpha-Delta 하이브리드",
+  "date": "20261202",
+  "selected_at": "2026-12-03 18:28:09",
+  "count": 5,
+  "candidates": [
+    {
+      "code": "001440",
+      "name": "대한전선",
+      "price": 20250,
+      "change_pct": 4.38,
+      "score": 96.2,
+      "score_detail": {
+        "alpha_score": 75.5,
+        "delta_score": 51.8,
+        "alpha_norm": 96.9,
+        "delta_norm": 66.2,
+        "alpha_weighted": 63.0,
+        "delta_weighted": 23.2,
+        "overlap_bonus": 10.0,
+        "source": [
+          "alpha",
+          "delta"
+        ]
+      },
+      "rank": 1,
+      "market_cap": 0,
+      "volume": 6048173,
+      "trading_value": 123906560465,
+      "themes": [
+        {
+          "code": "178",
+          "name": "전선"
+        },
+        {
+          "code": "123",
+          "name": "전력설비"
+        },
+        {
+          "code": "205",
+          "name": "원자력발전"
+        }
+      ]
+    },
+    {
+      "code": "001210",
+      "name": "금호전기",
+      "price": 7240,
+      "change_pct": 10.7,
+      "score": 65.0,
+      "score_detail": {
+        "alpha_score": 77.9,
+        "delta_score": 0.0,
+        "alpha_norm": 100.0,
+        "delta_norm": 0.0,
+        "alpha_weighted": 65.0,
+        "delta_weighted": 0.0,
+        "overlap_bonus": 0,
+        "source": [
+          "alpha"
+        ]
+      },
+      "rank": 2,
+      "market_cap": 0,
+      "volume": 9412828,
+      "trading_value": 71205905830,
+      "themes": [
+        {
+          "code": "33",
+          "name": "LED"
+        }
+      ]
+    },
+    {
+      "code": "017510",
+      "name": "세명전기",
+      "price": 6450,
+      "change_pct": 13.96,
+      "score": 63.3,
+      "score_detail": {
+        "alpha_score": 75.9,
+        "delta_score": 0.0,
+        "alpha_norm": 97.4,
+        "delta_norm": 0.0,
+        "alpha_weighted": 63.3,
+        "delta_weighted": 0.0,
+        "overlap_bonus": 0,
+        "source": [
+          "alpha"
+        ]
+      },
+      "rank": 3,
+      "market_cap": 0,
+      "volume": 4621678,
+      "trading_value": 30947194050,
+      "themes": [
+        {
+          "code": "123",
+          "name": "전력설비"
+        },
+        {
+          "code": "213",
+          "name": "해저터널(지하화/지하도로 등)"
+        },
+        {
+          "code": "250",
+          "name": "철도"
+        }
+      ]
+    },
+    {
+      "code": "267260",
+      "name": "HD현대일렉트릭",
+      "price": 493000,
+      "change_pct": 2.71,
+      "score": 35.0,
+      "score_detail": {
+        "alpha_score": 0.0,
+        "delta_score": 78.3,
+        "alpha_norm": 0.0,
+        "delta_norm": 100.0,
+        "alpha_weighted": 0.0,
+        "delta_weighted": 35.0,
+        "overlap_bonus": 0,
+        "source": [
+          "delta"
+        ]
+      },
+      "rank": 4,
+      "market_cap": 17771237555000,
+      "volume": 294121,
+      "trading_value": 146071806750,
+      "themes": [
+        {
+          "code": "123",
+          "name": "전력설비"
+        },
+        {
+          "code": "567",
+          "name": "밸류업(24년 기업가치 제고계획 발표)"
+        },
+        {
+          "code": "568",
+          "name": "코리아 밸류업 지수(Korea Value-up Index)"
+        },
+        {
+          "code": "329",
+          "name": "전력저장장치(ESS)"
+        }
+      ]
+    },
+    {
+      "code": "180640",
+      "name": "한진칼",
+      "price": 274000,
+      "change_pct": 1.86,
+      "score": 27.9,
+      "score_detail": {
+        "alpha_score": 0.0,
+        "delta_score": 62.5,
+        "alpha_norm": 0.0,
+        "delta_norm": 79.8,
+        "alpha_weighted": 0.0,
+        "delta_weighted": 27.9,
+        "overlap_bonus": 0,
+        "source": [
+          "delta"
+        ]
+      },
+      "rank": 5,
+      "market_cap": 18292863350000,
+      "volume": 310628,
+      "trading_value": 86107877750,
+      "themes": [
+        {
+          "code": "111",
+          "name": "지주사"
+        },
+        {
+          "code": "166",
+          "name": "항공/저가 항공사(LCC)"
+        },
+        {
+          "code": "571",
+          "name": "밸류업(25년 기업가치 제고계획 발표)"
+        },
+        {
+          "code": "568",
+          "name": "코리아 밸류업 지수(Korea Value-up Index)"
+        }
+      ]
+    }
+  ],
+  "params": {
+    "weight_alpha": 0.65,
+    "weight_delta": 0.35,
+    "overlap_bonus": 10.0,
+    "sub_top_n": 10,
+    "alpha_slot": 3,
+    "delta_slot": 2,
+    "score_normalization": "min-max per-strategy (0~100)",
+    "alpha_strategy": "momentum",
+    "delta_strategy": "theme_policy"
+  },
+  "simulation": null
+}
