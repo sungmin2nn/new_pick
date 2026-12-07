@@ -1,0 +1,206 @@
+{
+  "strategy_id": "hybrid_alpha_delta",
+  "strategy_name": "Alpha-Delta 하이브리드",
+  "date": "20261204",
+  "selected_at": "2026-12-08 06:08:27",
+  "count": 5,
+  "candidates": [
+    {
+      "code": "425040",
+      "name": "티이엠씨",
+      "price": 12800,
+      "change_pct": 10.73,
+      "score": 65.0,
+      "score_detail": {
+        "alpha_score": 83.0,
+        "delta_score": 0.0,
+        "alpha_norm": 100.0,
+        "delta_norm": 0.0,
+        "alpha_weighted": 65.0,
+        "delta_weighted": 0.0,
+        "overlap_bonus": 0,
+        "source": [
+          "alpha"
+        ]
+      },
+      "rank": 1,
+      "market_cap": 0,
+      "volume": 3179172,
+      "trading_value": 42973303150,
+      "themes": [
+        {
+          "code": "14",
+          "name": "반도체 재료/부품"
+        }
+      ]
+    },
+    {
+      "code": "089970",
+      "name": "브이엠",
+      "price": 41100,
+      "change_pct": 4.98,
+      "score": 63.6,
+      "score_detail": {
+        "alpha_score": 81.2,
+        "delta_score": 0.0,
+        "alpha_norm": 97.8,
+        "delta_norm": 0.0,
+        "alpha_weighted": 63.6,
+        "delta_weighted": 0.0,
+        "overlap_bonus": 0,
+        "source": [
+          "alpha"
+        ]
+      },
+      "rank": 2,
+      "market_cap": 0,
+      "volume": 2273412,
+      "trading_value": 98882000225,
+      "themes": [
+        {
+          "code": "12",
+          "name": "반도체 장비"
+        }
+      ]
+    },
+    {
+      "code": "416180",
+      "name": "신성에스티",
+      "price": 23200,
+      "change_pct": 10.48,
+      "score": 56.5,
+      "score_detail": {
+        "alpha_score": 72.1,
+        "delta_score": 0.0,
+        "alpha_norm": 86.9,
+        "delta_norm": 0.0,
+        "alpha_weighted": 56.5,
+        "delta_weighted": 0.0,
+        "overlap_bonus": 0,
+        "source": [
+          "alpha"
+        ]
+      },
+      "rank": 3,
+      "market_cap": 0,
+      "volume": 373730,
+      "trading_value": 9459450100,
+      "themes": [
+        {
+          "code": "329",
+          "name": "전력저장장치(ESS)"
+        },
+        {
+          "code": "227",
+          "name": "전기차"
+        }
+      ]
+    },
+    {
+      "code": "263860",
+      "name": "지니언스",
+      "price": 54400,
+      "change_pct": 9.79,
+      "score": 35.0,
+      "score_detail": {
+        "alpha_score": 0.0,
+        "delta_score": 63.9,
+        "alpha_norm": 0.0,
+        "delta_norm": 100.0,
+        "alpha_weighted": 0.0,
+        "delta_weighted": 35.0,
+        "overlap_bonus": 0,
+        "source": [
+          "delta"
+        ]
+      },
+      "rank": 4,
+      "market_cap": 493930240000,
+      "volume": 6399077,
+      "trading_value": 358058070550,
+      "themes": [
+        {
+          "code": "55",
+          "name": "보안주(정보)"
+        }
+      ]
+    },
+    {
+      "code": "017670",
+      "name": "SK텔레콤",
+      "price": 70200,
+      "change_pct": -1.27,
+      "score": 29.5,
+      "score_detail": {
+        "alpha_score": 0.0,
+        "delta_score": 53.9,
+        "alpha_norm": 0.0,
+        "delta_norm": 84.4,
+        "alpha_weighted": 0.0,
+        "delta_weighted": 29.5,
+        "overlap_bonus": 0,
+        "source": [
+          "delta"
+        ]
+      },
+      "rank": 5,
+      "market_cap": 15078261720600,
+      "volume": 2354493,
+      "trading_value": 171433085900,
+      "themes": [
+        {
+          "code": "373",
+          "name": "5G(5세대 이동통신)"
+        },
+        {
+          "code": "126",
+          "name": "통신"
+        },
+        {
+          "code": "426",
+          "name": "양자암호/양자컴퓨팅"
+        },
+        {
+          "code": "276",
+          "name": "클라우드 컴퓨팅"
+        },
+        {
+          "code": "104",
+          "name": "스마트홈(홈네트워크)"
+        },
+        {
+          "code": "567",
+          "name": "밸류업(24년 기업가치 제고계획 발표)"
+        },
+        {
+          "code": "362",
+          "name": "자율주행차"
+        },
+        {
+          "code": "568",
+          "name": "코리아 밸류업 지수(Korea Value-up Index)"
+        },
+        {
+          "code": "387",
+          "name": "블록체인"
+        },
+        {
+          "code": "462",
+          "name": "UAM(도심항공모빌리티)"
+        }
+      ]
+    }
+  ],
+  "params": {
+    "weight_alpha": 0.65,
+    "weight_delta": 0.35,
+    "overlap_bonus": 10.0,
+    "sub_top_n": 10,
+    "alpha_slot": 3,
+    "delta_slot": 2,
+    "score_normalization": "min-max per-strategy (0~100)",
+    "alpha_strategy": "momentum",
+    "delta_strategy": "theme_policy"
+  },
+  "simulation": null
+}
