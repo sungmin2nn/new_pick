@@ -251,24 +251,7 @@ jobs:
         except Exception as e:
             print(f'헬스체크 알림 오류: {e}')
 
-        # MDD 급락 경고
-        try:
-            import json
-            from pathlib import Path
-            MDD_THRESHOLD = -15.0
-            for tid in ['team_a','team_b','team_c','team_d','team_e','team_f','team_g','team_h','team_i']:
-                pf_path = Path(f'data/arena/{tid}/portfolio.json')
-                if not pf_path.exists(): continue
-                pf = json.loads(pf_path.read_text())
-                mdd = pf.get('max_drawdown_pct', 0)
-                ret = pf.get('total_return_pct', 0)
-                name = pf.get('team_id', tid)
-                if mdd >= abs(MDD_THRESHOLD) or ret <= MDD_THRESHOLD:
-                    msg = f'🚨 <b>MDD 경고: {name}</b>\nMDD: -{mdd:.1f}%\n누적: {ret:+.1f}%\n자본: {pf.get(\"current_capital\",0):,.0f}원'
-                    notifier.send_message(msg, msg_type='error_alert')
-                    print(f'MDD 경고 발송: {name} MDD=-{mdd:.1f}%')
-        except Exception as e:
-            print(f'MDD 경고 오류: {e}')
+        # MDD 경고 제거 (2026-12-09): 가상 팀 성적이 실제 가격으로 재현되지 않아 경고가 의미 없음
 
         # 일일 리포트 요약
         try:
