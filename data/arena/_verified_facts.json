@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-09T05:12:24.255816+09:00",
+  "generated_at": "2026-12-10T08:15:47.594697+09:00",
   "consumer_contract": {
     "rule_1": "이 파일의 숫자만 인용. raw daily/portfolio/trades 파일 직접 인용 금지",
     "rule_2": "단위 명시 필수. capital-basis vs stock-basis 혼동 시 환각",
@@ -14,7 +14,7 @@
       "strategy_id": "momentum",
       "enabled": true,
       "exists": true,
-      "operational_days": 153,
+      "operational_days": 154,
       "capital": {
         "initial_krw": 10000000,
         "computed_current_krw": 106071129,
@@ -41,9 +41,9 @@
         "portfolio_json_wins": 333
       },
       "data_health": {
-        "daily_files_count": 153,
+        "daily_files_count": 154,
         "first_date": "20260409",
-        "last_date": "20261209",
+        "last_date": "20261210",
         "trade_count_matches_portfolio": true,
         "capital_matches_portfolio": true
       },
@@ -180,7 +180,7 @@
       "strategy_id": "frontier_gap",
       "enabled": true,
       "exists": true,
-      "operational_days": 138,
+      "operational_days": 139,
       "capital": {
         "initial_krw": 10000000,
         "computed_current_krw": 90842553,
@@ -207,9 +207,9 @@
         "portfolio_json_wins": 279
       },
       "data_health": {
-        "daily_files_count": 138,
+        "daily_files_count": 139,
         "first_date": "20260423",
-        "last_date": "20261209",
+        "last_date": "20261210",
         "trade_count_matches_portfolio": true,
         "capital_matches_portfolio": true
       },
@@ -303,7 +303,7 @@
       "strategy_id": "sector_rotation",
       "enabled": true,
       "exists": true,
-      "operational_days": 140,
+      "operational_days": 141,
       "capital": {
         "initial_krw": 10000000,
         "computed_current_krw": 11446608,
@@ -330,9 +330,9 @@
         "portfolio_json_wins": 250
       },
       "data_health": {
-        "daily_files_count": 140,
+        "daily_files_count": 141,
         "first_date": "20260423",
-        "last_date": "20261209",
+        "last_date": "20261210",
         "trade_count_matches_portfolio": true,
         "capital_matches_portfolio": true
       },
@@ -387,7 +387,7 @@
       "strategy_id": "opening_30min_volume_burst",
       "enabled": true,
       "exists": true,
-      "operational_days": 121,
+      "operational_days": 122,
       "capital": {
         "initial_krw": 10000000,
         "computed_current_krw": 62381978,
@@ -414,9 +414,9 @@
         "portfolio_json_wins": 236
       },
       "data_health": {
-        "daily_files_count": 121,
+        "daily_files_count": 122,
         "first_date": "20260527",
-        "last_date": "20261209",
+        "last_date": "20261210",
         "trade_count_matches_portfolio": true,
         "capital_matches_portfolio": true
       },
@@ -474,69 +474,72 @@
     },
     "capital_krw": {
       "total": 3000000,
-      "current": 2561689,
-      "used": 2826640,
-      "realized_pnl": -461111,
-      "unrealized_pnl": 22800
+      "current": 2574719,
+      "used": 2649840,
+      "realized_pnl": -434681,
+      "unrealized_pnl": 9400
     },
     "returns": {
-      "cumulative_pct": -14.61,
-      "simple_sum_pct": -116.73,
-      "average_per_trade_pct": -0.27
+      "cumulative_pct": -14.18,
+      "simple_sum_pct": -112.68,
+      "average_per_trade_pct": -0.26
     },
     "trades": {
-      "total": 433,
-      "wins_computed": 115,
-      "losses_computed": 318,
-      "win_rate_pct": 26.6
+      "total": 437,
+      "wins_computed": 116,
+      "losses_computed": 321,
+      "win_rate_pct": 26.5
     },
     "positions": {
       "active_count": 5,
       "active": [
         {
-          "code": "028300",
-          "name": "HLB",
-          "entry_date": "2026-11-27",
-          "unrealized_pnl_pct": -1.54,
-          "selection_reason": "고점 36.5%"
-        },
-        {
           "code": "000990",
           "name": "DB하이텍",
           "entry_date": "2026-12-02",
-          "unrealized_pnl_pct": 3.33,
+          "unrealized_pnl_pct": 2.0,
           "selection_reason": "고점 28.6%"
-        },
-        {
-          "code": "062040",
-          "name": "산일전기",
-          "entry_date": "2026-12-02",
-          "unrealized_pnl_pct": -2.02,
-          "selection_reason": "고점 26.4%"
-        },
-        {
-          "code": "950160",
-          "name": "코오롱티슈진",
-          "entry_date": "2026-12-08",
-          "unrealized_pnl_pct": 0,
-          "selection_reason": "5일 44.9% | 10일 30.8% | 고점 50.7%"
         },
         {
           "code": "095340",
           "name": "ISC",
           "entry_date": "2026-12-08",
-          "unrealized_pnl_pct": 4.5,
+          "unrealized_pnl_pct": 1.15,
           "selection_reason": "고점 27.7%"
+        },
+        {
+          "code": "180640",
+          "name": "한진칼",
+          "entry_date": "2026-12-09",
+          "unrealized_pnl_pct": -2.6,
+          "selection_reason": "5일 27.3% | 고점 32.7%"
+        },
+        {
+          "code": "006120",
+          "name": "SK디스커버리",
+          "entry_date": "2026-12-09",
+          "unrealized_pnl_pct": 0.54,
+          "selection_reason": "5일 17.3%"
+        },
+        {
+          "code": "950160",
+          "name": "코오롱티슈진",
+          "entry_date": "2026-12-10",
+          "unrealized_pnl_pct": 0,
+          "selection_reason": "5일 44.8% | 10일 40.9% | 고점 51.5%"
         }
       ],
-      "cooldown_count": 3,
+      "cooldown_count": 6,
       "cooldown": {
         "181710": "2026-12-10",
         "131290": "2026-12-11",
-        "007810": "2026-12-15"
+        "007810": "2026-12-15",
+        "028300": "2026-12-16",
+        "062040": "2026-12-16",
+        "043260": "2026-12-17"
       }
     },
-    "last_updated": "2026-12-09 03:57:55"
+    "last_updated": "2026-12-10 06:33:58"
   },
   "bollinger": {
     "system_name": "Bollinger 스윙",
@@ -547,37 +550,44 @@
       "candidates_pattern": "data/bnf/bollinger_candidates_*.json"
     },
     "trades": {
-      "total": 231,
-      "wins": 151,
+      "total": 236,
+      "wins": 156,
       "losses": 79,
-      "win_rate_pct": 65.37,
-      "total_profit_krw": 4108821
+      "win_rate_pct": 66.1,
+      "total_profit_krw": 4244471
     },
     "positions": {
-      "active_count": 2,
+      "active_count": 3,
       "active": [
+        {
+          "code": "007390",
+          "name": "네이처셀",
+          "entry_date": "2026-12-10",
+          "unrealized_pnl_pct": 0,
+          "selection_reason": "BB%B=0.15, RSI=36.9, Vol=1.2x"
+        },
         {
           "code": "175330",
           "name": "JB금융지주",
-          "entry_date": "2026-12-08",
-          "unrealized_pnl_pct": 0.84,
-          "selection_reason": "BB%B=0.22, RSI=35.8, Vol=1.2x"
+          "entry_date": "2026-12-10",
+          "unrealized_pnl_pct": 0,
+          "selection_reason": "BB%B=0.24, RSI=35.5, Vol=1.0x"
         },
         {
-          "code": "035250",
-          "name": "강원랜드",
-          "entry_date": "2026-12-09",
+          "code": "373220",
+          "name": "LG에너지솔루션",
+          "entry_date": "2026-12-10",
           "unrealized_pnl_pct": 0,
-          "selection_reason": "BB%B=-0.13, RSI=30.4, Vol=1.7x"
+          "selection_reason": "BB%B=0.30, RSI=34.8, Vol=1.2x"
         }
       ]
     },
-    "last_updated": "2026-12-09 03:56:35"
+    "last_updated": "2026-12-10 06:31:39"
   },
   "duplicate_runs": {
     "checked": true,
-    "total_entries": 157,
-    "unique_dates": 152,
+    "total_entries": 158,
+    "unique_dates": 153,
     "duplicates": {
       "20260901": 2,
       "20260929": 2,

@@ -1,0 +1,775 @@
+{
+  "date": "20261210",
+  "status": "success",
+  "teams": {
+    "team_a": {
+      "team_id": "team_a",
+      "team_name": "Alpha Momentum",
+      "strategy_id": "momentum",
+      "status": "success",
+      "selection": {
+        "strategy_id": "momentum",
+        "strategy_name": "모멘텀 추세",
+        "date": "20261208",
+        "selected_at": "2026-12-10 07:20:46",
+        "count": 5,
+        "candidates": [
+          {
+            "code": "136540",
+            "name": "윈스테크넷",
+            "price": 18660,
+            "change_pct": 9.06,
+            "score": 86.7,
+            "score_detail": {
+              "change_pct": 21.704312114989737,
+              "trading_value": 30.0,
+              "volume_surge": 20,
+              "price_level": 15
+            },
+            "rank": 1,
+            "market_cap": 0,
+            "volume": 5449561,
+            "trading_value": 102490113665
+          },
+          {
+            "code": "004020",
+            "name": "현대제철",
+            "price": 31600,
+            "change_pct": 12.26,
+            "score": 79.9,
+            "score_detail": {
+              "change_pct": 29.370294318959616,
+              "trading_value": 15.553332443462464,
+              "volume_surge": 20,
+              "price_level": 15
+            },
+            "rank": 2,
+            "market_cap": 0,
+            "volume": 1711392,
+            "trading_value": 53135427000
+          },
+          {
+            "code": "039980",
+            "name": "폴라리스AI",
+            "price": 5290,
+            "change_pct": 12.67,
+            "score": 76.4,
+            "score_detail": {
+              "change_pct": 30.35249828884326,
+              "trading_value": 11.097190061839122,
+              "volume_surge": 20,
+              "price_level": 15
+            },
+            "rank": 3,
+            "market_cap": 0,
+            "volume": 6968108,
+            "trading_value": 37911742360
+          },
+          {
+            "code": "0015S0",
+            "name": "페스카로",
+            "price": 8600,
+            "change_pct": 14.36,
+            "score": 75.9,
+            "score_detail": {
+              "change_pct": 34.40109514031485,
+              "trading_value": 6.496952246306204,
+              "volume_surge": 20,
+              "price_level": 15
+            },
+            "rank": 4,
+            "market_cap": 0,
+            "volume": 2578501,
+            "trading_value": 22195779140
+          },
+          {
+            "code": "0011A0",
+            "name": "액스비스",
+            "price": 9100,
+            "change_pct": 14.61,
+            "score": 73.1,
+            "score_detail": {
+              "change_pct": 35.0,
+              "trading_value": 3.149928398510963,
+              "volume_surge": 20,
+              "price_level": 15
+            },
+            "rank": 5,
+            "market_cap": 0,
+            "volume": 1194930,
+            "trading_value": 10761217320
+          }
+        ],
+        "params": {
+          "min_price": 3000,
+          "min_change": 3.0,
+          "max_change": 15.0,
+          "min_trading_value": 30,
+          "weights": {
+            "change_pct": 35,
+            "trading_value": 30,
+            "volume_surge": 20,
+            "price_level": 15
+          }
+        },
+        "simulation": null
+      },
+      "simulation": {
+        "date": "20261210",
+        "strategy_id": "momentum",
+        "strategy_name": "Alpha Momentum",
+        "holding_days": 1,
+        "total_trades": 0,
+        "wins": 0,
+        "losses": 0,
+        "win_rate": 0,
+        "total_return": 0,
+        "avg_return": 0,
+        "profit_exits": 0,
+        "loss_exits": 0,
+        "close_exits": 0,
+        "trailing_exits": 0,
+        "close_multiday_exits": 0,
+        "results": []
+      }
+    },
+    "team_e": {
+      "team_id": "team_e",
+      "team_name": "Echo Frontier",
+      "strategy_id": "frontier_gap",
+      "status": "success",
+      "selection": {
+        "strategy_id": "frontier_gap",
+        "strategy_name": "프론티어 갭",
+        "date": "20261208",
+        "selected_at": "2026-12-10 07:20:54",
+        "count": 2,
+        "candidates": [
+          {
+            "code": "347890",
+            "name": "엠엑스온",
+            "price": 3530,
+            "change_pct": 3.9764359351988214,
+            "score": 81.3,
+            "score_detail": {
+              "gap_pct": 40.0,
+              "volume_surge": 35.0,
+              "trading_value": 1.3448815721711893,
+              "price_level": 5.0
+            },
+            "rank": 1,
+            "market_cap": 63629382960,
+            "volume": 6427883,
+            "trading_value": 26708615040
+          },
+          {
+            "code": "471800",
+            "name": "에이엘로봇",
+            "price": 14600,
+            "change_pct": 3.0345800988002827,
+            "score": 55.7,
+            "score_detail": {
+              "gap_pct": 30.525627956820625,
+              "volume_surge": 0.18918059593023256,
+              "trading_value": 15.0,
+              "price_level": 10
+            },
+            "rank": 2,
+            "market_cap": 208615745520,
+            "volume": 17810261,
+            "trading_value": 297891824745
+          }
+        ],
+        "params": {
+          "gap_min": 2.0,
+          "gap_max": 5.0,
+          "min_price": 3000,
+          "min_trading_value": 50,
+          "volume_surge_mult": 2.0,
+          "weights": {
+            "gap_pct": 40,
+            "volume_surge": 35,
+            "trading_value": 15,
+            "price_level": 10
+          }
+        },
+        "simulation": null
+      },
+      "simulation": {
+        "date": "20261210",
+        "strategy_id": "frontier_gap",
+        "strategy_name": "Echo Frontier",
+        "holding_days": 1,
+        "total_trades": 0,
+        "wins": 0,
+        "losses": 0,
+        "win_rate": 0,
+        "total_return": 0,
+        "avg_return": 0,
+        "profit_exits": 0,
+        "loss_exits": 0,
+        "close_exits": 0,
+        "trailing_exits": 0,
+        "close_multiday_exits": 0,
+        "results": []
+      }
+    },
+    "team_h": {
+      "team_id": "team_h",
+      "team_name": "Theta Sector",
+      "strategy_id": "sector_rotation",
+      "status": "success",
+      "selection": {
+        "strategy_id": "sector_rotation",
+        "strategy_name": "섹터 로테이션 (KOSPI 업종)",
+        "date": "20261208",
+        "selected_at": "2026-12-10 07:45:18",
+        "count": 5,
+        "candidates": [
+          {
+            "code": "005930",
+            "name": "삼성전자",
+            "price": 187000,
+            "change_pct": 0.81,
+            "score": 72.43,
+            "score_detail": {
+              "sector_strength": 35,
+              "stock_momentum": 2.43,
+              "market_cap_rank": 20.0,
+              "volume_surge": 15.0
+            },
+            "rank": 1,
+            "market_cap": 1093254099696000,
+            "volume": 12428867,
+            "trading_value": 2295558782850
+          },
+          {
+            "code": "051910",
+            "name": "LG화학",
+            "price": 247500,
+            "change_pct": 10.0,
+            "score": 65.78,
+            "score_detail": {
+              "sector_strength": 35,
+              "stock_momentum": 30.0,
+              "market_cap_rank": 0.32,
+              "volume_surge": 0.46
+            },
+            "rank": 2,
+            "market_cap": 17471604397500,
+            "volume": 288870,
+            "trading_value": 69967340500
+          },
+          {
+            "code": "003670",
+            "name": "포스코퓨처엠",
+            "price": 188000,
+            "change_pct": 8.99,
+            "score": 62.73,
+            "score_detail": {
+              "sector_strength": 35,
+              "stock_momentum": 26.97,
+              "market_cap_rank": 0.31,
+              "volume_surge": 0.46
+            },
+            "rank": 3,
+            "market_cap": 16721889360000,
+            "volume": 379765,
+            "trading_value": 69791461550
+          },
+          {
+            "code": "005490",
+            "name": "POSCO홀딩스",
+            "price": 289500,
+            "change_pct": 8.43,
+            "score": 61.67,
+            "score_detail": {
+              "sector_strength": 35,
+              "stock_momentum": 25.29,
+              "market_cap_rank": 0.42,
+              "volume_surge": 0.96
+            },
+            "rank": 4,
+            "market_cap": 22940422066500,
+            "volume": 516490,
+            "trading_value": 147608305250
+          },
+          {
+            "code": "373220",
+            "name": "LG에너지솔루션",
+            "price": 326000,
+            "change_pct": 7.95,
+            "score": 61.1,
+            "score_detail": {
+              "sector_strength": 35,
+              "stock_momentum": 23.85,
+              "market_cap_rank": 1.4,
+              "volume_surge": 0.85
+            },
+            "rank": 5,
+            "market_cap": 76284000000000,
+            "volume": 407994,
+            "trading_value": 130834875000
+          }
+        ],
+        "params": {
+          "top_sectors": 5,
+          "stocks_per_sector": 3,
+          "min_price": 3000,
+          "min_market_cap": 100000000000,
+          "min_trading_value": 5000000000,
+          "min_change_pct": 0.5,
+          "weights": {
+            "sector_strength": 35,
+            "stock_momentum": 30,
+            "market_cap_rank": 20,
+            "volume_surge": 15
+          }
+        },
+        "simulation": null
+      },
+      "simulation": {
+        "date": "20261210",
+        "strategy_id": "sector_rotation",
+        "strategy_name": "Theta Sector",
+        "holding_days": 1,
+        "total_trades": 0,
+        "wins": 0,
+        "losses": 0,
+        "win_rate": 0,
+        "total_return": 0,
+        "avg_return": 0,
+        "profit_exits": 0,
+        "loss_exits": 0,
+        "close_exits": 0,
+        "trailing_exits": 0,
+        "close_multiday_exits": 0,
+        "results": []
+      }
+    },
+    "team_k": {
+      "team_id": "team_k",
+      "team_name": "Iota Flow",
+      "strategy_id": "foreign_flow_momentum",
+      "status": "no_candidates",
+      "simulation": null
+    },
+    "team_j": {
+      "team_id": "team_j",
+      "team_name": "Mu Burst",
+      "strategy_id": "opening_30min_volume_burst",
+      "status": "success",
+      "selection": {
+        "strategy_id": "opening_30min_volume_burst",
+        "strategy_name": "개장 30분 거래대금 폭발 (한국 골든타임)",
+        "date": "20261208",
+        "selected_at": "2026-12-10 07:46:18",
+        "count": 5,
+        "candidates": [
+          {
+            "code": "347890",
+            "name": "엠엑스온",
+            "price": 3740,
+            "change_pct": 10.16,
+            "score": 72.53,
+            "score_detail": {
+              "volume_surge": 45.0,
+              "price_momentum": 13.63,
+              "absolute_value": 3.91,
+              "price_level": 10
+            },
+            "rank": 1,
+            "market_cap": 63629382960,
+            "volume": 6427883,
+            "trading_value": 26708615040
+          },
+          {
+            "code": "092200",
+            "name": "디아이씨",
+            "price": 5470,
+            "change_pct": 22.37,
+            "score": 44.6,
+            "score_detail": {
+              "volume_surge": 1.21,
+              "price_momentum": 30.0,
+              "absolute_value": 3.39,
+              "price_level": 10
+            },
+            "rank": 2,
+            "market_cap": 212720472430,
+            "volume": 4317111,
+            "trading_value": 23176784236
+          },
+          {
+            "code": "170790",
+            "name": "파이오링크",
+            "price": 19340,
+            "change_pct": 16.23,
+            "score": 39.54,
+            "score_detail": {
+              "volume_surge": 0.65,
+              "price_momentum": 21.77,
+              "absolute_value": 7.13,
+              "price_level": 10
+            },
+            "rank": 3,
+            "market_cap": 123724458900,
+            "volume": 2644875,
+            "trading_value": 48690102365
+          },
+          {
+            "code": "108860",
+            "name": "셀바스AI",
+            "price": 9440,
+            "change_pct": 15.83,
+            "score": 38.65,
+            "score_detail": {
+              "volume_surge": 1.63,
+              "price_momentum": 21.23,
+              "absolute_value": 5.78,
+              "price_level": 10
+            },
+            "rank": 4,
+            "market_cap": 254075617600,
+            "volume": 4250305,
+            "trading_value": 39506730230
+          },
+          {
+            "code": "136540",
+            "name": "윈스테크넷",
+            "price": 18660,
+            "change_pct": 9.06,
+            "score": 37.82,
+            "score_detail": {
+              "volume_surge": 0.67,
+              "price_momentum": 12.15,
+              "absolute_value": 15.0,
+              "price_level": 10
+            },
+            "rank": 5,
+            "market_cap": 229140060360,
+            "volume": 5449561,
+            "trading_value": 102490113665
+          }
+        ],
+        "params": {
+          "value_surge_min": 3.0,
+          "price_up_min_pct": 1.5,
+          "min_price": 2000,
+          "min_market_cap": 50000000000,
+          "min_trading_value": 5000000000,
+          "history_days": 7,
+          "weights": {
+            "volume_surge": 45,
+            "price_momentum": 30,
+            "absolute_value": 15,
+            "price_level": 10
+          }
+        },
+        "simulation": null
+      },
+      "simulation": {
+        "date": "20261210",
+        "strategy_id": "opening_30min_volume_burst",
+        "strategy_name": "Mu Burst",
+        "holding_days": 1,
+        "total_trades": 0,
+        "wins": 0,
+        "losses": 0,
+        "win_rate": 0,
+        "total_return": 0,
+        "avg_return": 0,
+        "profit_exits": 0,
+        "loss_exits": 0,
+        "close_exits": 0,
+        "trailing_exits": 0,
+        "close_multiday_exits": 0,
+        "results": []
+      }
+    }
+  },
+  "leaderboard": {
+    "ranking": [
+      {
+        "team_id": "team_a",
+        "team_name": "Alpha Momentum",
+        "emoji": "🔴",
+        "elo": 1341,
+        "rank": 1,
+        "total_1st": 70,
+        "total_2nd": 32,
+        "total_3rd": 21,
+        "total_4th": 15,
+        "best_day_return": 58.29,
+        "worst_day_return": -15.98,
+        "total_5th": 18,
+        "elo_rank": 1
+      },
+      {
+        "team_id": "team_e",
+        "team_name": "Echo Frontier",
+        "emoji": "🟣",
+        "elo": 1238,
+        "rank": 2,
+        "total_1st": 30,
+        "total_2nd": 68,
+        "total_3rd": 26,
+        "total_4th": 23,
+        "best_day_return": 40.86,
+        "worst_day_return": -15.97,
+        "total_6th": 2,
+        "total_5th": 7,
+        "elo_rank": 2
+      },
+      {
+        "team_id": "team_h",
+        "team_name": "Theta Sector",
+        "emoji": "🔷",
+        "elo": 992,
+        "rank": 3,
+        "total_1st": 9,
+        "total_2nd": 12,
+        "total_3rd": 62,
+        "total_4th": 33,
+        "best_day_return": 39.94,
+        "worst_day_return": -15.96,
+        "total_5th": 31,
+        "elo_rank": 3
+      },
+      {
+        "team_id": "team_k",
+        "team_name": "Iota Flow",
+        "emoji": "💎",
+        "elo": 793,
+        "rank": 4,
+        "total_1st": 14,
+        "total_2nd": 16,
+        "total_3rd": 18,
+        "total_4th": 54,
+        "best_day_return": 34.03,
+        "worst_day_return": -15.95,
+        "total_5th": 27,
+        "elo_rank": 4
+      },
+      {
+        "team_id": "team_j",
+        "team_name": "Mu Burst",
+        "emoji": "💥",
+        "elo": 703,
+        "rank": 5,
+        "total_1st": 26,
+        "total_2nd": 22,
+        "total_3rd": 19,
+        "total_4th": 14,
+        "best_day_return": 76.7,
+        "worst_day_return": -15.97,
+        "total_5th": 48,
+        "elo_rank": 5
+      }
+    ],
+    "recent_history": [
+      {
+        "date": "20261202",
+        "ranking": [
+          {
+            "rank": 1,
+            "team_id": "team_e",
+            "total_return": 17.18,
+            "win_rate": 60.0,
+            "trades": 5
+          },
+          {
+            "rank": 2,
+            "team_id": "team_j",
+            "total_return": 3.37,
+            "win_rate": 40.0,
+            "trades": 5
+          },
+          {
+            "rank": 3,
+            "team_id": "team_h",
+            "total_return": 0.52,
+            "win_rate": 80.0,
+            "trades": 5
+          },
+          {
+            "rank": 4,
+            "team_id": "team_k",
+            "total_return": 0,
+            "win_rate": 0,
+            "trades": 0
+          },
+          {
+            "rank": 5,
+            "team_id": "team_a",
+            "total_return": -9.83,
+            "win_rate": 20.0,
+            "trades": 5
+          }
+        ]
+      },
+      {
+        "date": "20261203",
+        "ranking": [
+          {
+            "rank": 1,
+            "team_id": "team_a",
+            "total_return": 22.91,
+            "win_rate": 80.0,
+            "trades": 5
+          },
+          {
+            "rank": 2,
+            "team_id": "team_e",
+            "total_return": 19.56,
+            "win_rate": 80.0,
+            "trades": 5
+          },
+          {
+            "rank": 3,
+            "team_id": "team_h",
+            "total_return": 16.38,
+            "win_rate": 80.0,
+            "trades": 5
+          },
+          {
+            "rank": 4,
+            "team_id": "team_j",
+            "total_return": 8.59,
+            "win_rate": 100.0,
+            "trades": 5
+          },
+          {
+            "rank": 5,
+            "team_id": "team_k",
+            "total_return": 0,
+            "win_rate": 0,
+            "trades": 0
+          }
+        ]
+      },
+      {
+        "date": "20261208",
+        "ranking": [
+          {
+            "rank": 1,
+            "team_id": "team_a",
+            "total_return": 0,
+            "win_rate": 0,
+            "trades": 0
+          },
+          {
+            "rank": 2,
+            "team_id": "team_e",
+            "total_return": 0,
+            "win_rate": 0,
+            "trades": 0
+          },
+          {
+            "rank": 3,
+            "team_id": "team_h",
+            "total_return": 0,
+            "win_rate": 0,
+            "trades": 0
+          },
+          {
+            "rank": 4,
+            "team_id": "team_k",
+            "total_return": 0,
+            "win_rate": 0,
+            "trades": 0
+          },
+          {
+            "rank": 5,
+            "team_id": "team_j",
+            "total_return": 0,
+            "win_rate": 0,
+            "trades": 0
+          }
+        ]
+      },
+      {
+        "date": "20261209",
+        "ranking": [
+          {
+            "rank": 1,
+            "team_id": "team_a",
+            "total_return": 0,
+            "win_rate": 0,
+            "trades": 0
+          },
+          {
+            "rank": 2,
+            "team_id": "team_e",
+            "total_return": 0,
+            "win_rate": 0,
+            "trades": 0
+          },
+          {
+            "rank": 3,
+            "team_id": "team_h",
+            "total_return": 0,
+            "win_rate": 0,
+            "trades": 0
+          },
+          {
+            "rank": 4,
+            "team_id": "team_k",
+            "total_return": 0,
+            "win_rate": 0,
+            "trades": 0
+          },
+          {
+            "rank": 5,
+            "team_id": "team_j",
+            "total_return": 0,
+            "win_rate": 0,
+            "trades": 0
+          }
+        ]
+      },
+      {
+        "date": "20261210",
+        "ranking": [
+          {
+            "rank": 1,
+            "team_id": "team_a",
+            "total_return": 0,
+            "win_rate": 0,
+            "trades": 0
+          },
+          {
+            "rank": 2,
+            "team_id": "team_e",
+            "total_return": 0,
+            "win_rate": 0,
+            "trades": 0
+          },
+          {
+            "rank": 3,
+            "team_id": "team_h",
+            "total_return": 0,
+            "win_rate": 0,
+            "trades": 0
+          },
+          {
+            "rank": 4,
+            "team_id": "team_k",
+            "total_return": 0,
+            "win_rate": 0,
+            "trades": 0
+          },
+          {
+            "rank": 5,
+            "team_id": "team_j",
+            "total_return": 0,
+            "win_rate": 0,
+            "trades": 0
+          }
+        ]
+      }
+    ],
+    "total_days": 158,
+    "last_updated": "2026-12-10 07:46:29"
+  }
+}
