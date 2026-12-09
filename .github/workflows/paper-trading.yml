@@ -229,15 +229,7 @@ jobs:
             print('Telegram 미설정 - 알림 생략')
             exit(0)
 
-        # Arena 결과 알림
-        try:
-            from paper_trading.arena.arena_manager import ArenaManager
-            arena = ArenaManager()
-            msg = arena.format_telegram_daily(today)
-            notifier.send_message(msg, msg_type='arena_report')
-            print('Arena 결과 알림 전송')
-        except Exception as e:
-            print(f'Arena 알림 오류: {e}')
+        # Arena 결과 알림 제거 (2026-12-09): 가상 팀 수익률이 실제 가격으로 재현되지 않음
 
         # 헬스체크 알림 (이슈 있을 때만)
         try:
@@ -253,42 +245,7 @@ jobs:
 
         # MDD 경고 제거 (2026-12-09): 가상 팀 성적이 실제 가격으로 재현되지 않아 경고가 의미 없음
 
-        # 일일 리포트 요약
-        try:
-            import json
-            from pathlib import Path
-            teams = []
-            for tid in ['team_a','team_b','team_c','team_d','team_e','team_f','team_g','team_h','team_i']:
-                pf_path = Path(f'data/arena/{tid}/portfolio.json')
-                if not pf_path.exists(): continue
-                pf = json.loads(pf_path.read_text())
-                if pf.get('trading_days', 0) == 0: continue
-                wr = round(pf['total_wins']/pf['total_trades']*100) if pf['total_trades'] > 0 else 0
-                teams.append((tid, pf.get('total_return_pct',0), wr, pf.get('current_capital',0), pf.get('trading_days',0)))
-
-            if teams:
-                teams.sort(key=lambda x: -x[1])
-                total_cap = sum(t[3] for t in teams)
-                total_init = 10_000_000 * len(teams)
-                total_ret = (total_cap - total_init) / total_init * 100 if total_init > 0 else 0
-
-                lines = ['📊 <b>일일 리포트</b>', f'날짜: {today}', f'총 자산: {total_cap:,.0f}원 ({total_ret:+.1f}%)', '']
-                medals = ['🥇','🥈','🥉','4️⃣','5️⃣','6️⃣','7️⃣','8️⃣','9️⃣']
-                for i, (tid, ret, wr, cap, days) in enumerate(teams):
-                    m = medals[i] if i < len(medals) else f'{i+1}.'
-                    lines.append(f'{m} {tid}: {ret:+.1f}% 승률{wr}% ({days}일)')
-
-                # BNF 현황
-                bnf_path = Path('data/bnf/positions.json')
-                if bnf_path.exists():
-                    bnf = json.loads(bnf_path.read_text())
-                    bs = bnf.get('stats', {})
-                    lines.append(f'\n🎯 BNF: {bs.get(\"total_return\",0):+.1f}% 승률{bs.get(\"win_rate\",0):.0f}% 포지션{bs.get(\"open_positions\",0)}개')
-
-                notifier.send_message('\n'.join(lines), msg_type='daily_summary')
-                print('일일 리포트 전송')
-        except Exception as e:
-            print(f'일일 리포트 오류: {e}')
+        # 일일 리포트 요약 제거 (2026-12-09): 가상 팀 수익률이 실제 가격으로 재현되지 않음
         "
 
     - name: Send Error Alert (on failure)
