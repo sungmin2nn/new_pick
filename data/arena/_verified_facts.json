@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-10T08:15:47.594697+09:00",
+  "generated_at": "2026-12-11T10:01:41.471065+09:00",
   "consumer_contract": {
     "rule_1": "이 파일의 숫자만 인용. raw daily/portfolio/trades 파일 직접 인용 금지",
     "rule_2": "단위 명시 필수. capital-basis vs stock-basis 혼동 시 환각",
@@ -14,18 +14,18 @@
       "strategy_id": "momentum",
       "enabled": true,
       "exists": true,
-      "operational_days": 154,
+      "operational_days": 155,
       "capital": {
         "initial_krw": 10000000,
-        "computed_current_krw": 106071129,
+        "computed_current_krw": 107708165,
         "computed_current_source": "sum(daily/<date>/trades.json/total_return_amount) + initial",
-        "portfolio_json_current_krw": 106071129.0
+        "portfolio_json_current_krw": 107708165.0
       },
       "returns_capital_basis": {
-        "cumulative_pct": 960.71,
+        "cumulative_pct": 977.08,
         "best_day_impact_pct": 11.59,
         "worst_day_impact_pct": -3.19,
-        "portfolio_json_cumulative_pct": 960.71,
+        "portfolio_json_cumulative_pct": 977.08,
         "_note": "stock-basis (daily/<date>/summary.json::simulation.total_return) 는 5종목 평균 수익률이라 자본 영향 아님 — 인용 금지"
       },
       "drawdown": {
@@ -33,17 +33,17 @@
         "portfolio_json_max_pct": 7.93
       },
       "trades": {
-        "total_daily_sum": 617,
-        "wins_daily_sum": 333,
-        "losses_daily_sum": 284,
-        "win_rate_pct": 53.97,
-        "portfolio_json_total": 617,
-        "portfolio_json_wins": 333
+        "total_daily_sum": 622,
+        "wins_daily_sum": 336,
+        "losses_daily_sum": 286,
+        "win_rate_pct": 54.02,
+        "portfolio_json_total": 622,
+        "portfolio_json_wins": 336
       },
       "data_health": {
-        "daily_files_count": 154,
+        "daily_files_count": 155,
         "first_date": "20260409",
-        "last_date": "20261210",
+        "last_date": "20261211",
         "trade_count_matches_portfolio": true,
         "capital_matches_portfolio": true
       },
@@ -180,18 +180,18 @@
       "strategy_id": "frontier_gap",
       "enabled": true,
       "exists": true,
-      "operational_days": 139,
+      "operational_days": 140,
       "capital": {
         "initial_krw": 10000000,
-        "computed_current_krw": 90842553,
+        "computed_current_krw": 93048215,
         "computed_current_source": "sum(daily/<date>/trades.json/total_return_amount) + initial",
-        "portfolio_json_current_krw": 90842553.0
+        "portfolio_json_current_krw": 93048215.0
       },
       "returns_capital_basis": {
-        "cumulative_pct": 808.43,
+        "cumulative_pct": 830.48,
         "best_day_impact_pct": 8.63,
         "worst_day_impact_pct": -3.19,
-        "portfolio_json_cumulative_pct": 808.43,
+        "portfolio_json_cumulative_pct": 830.48,
         "_note": "stock-basis (daily/<date>/summary.json::simulation.total_return) 는 5종목 평균 수익률이라 자본 영향 아님 — 인용 금지"
       },
       "drawdown": {
@@ -199,17 +199,17 @@
         "portfolio_json_max_pct": 9.19
       },
       "trades": {
-        "total_daily_sum": 523,
-        "wins_daily_sum": 279,
-        "losses_daily_sum": 244,
-        "win_rate_pct": 53.35,
-        "portfolio_json_total": 523,
-        "portfolio_json_wins": 279
+        "total_daily_sum": 528,
+        "wins_daily_sum": 283,
+        "losses_daily_sum": 245,
+        "win_rate_pct": 53.6,
+        "portfolio_json_total": 528,
+        "portfolio_json_wins": 283
       },
       "data_health": {
-        "daily_files_count": 139,
+        "daily_files_count": 140,
         "first_date": "20260423",
-        "last_date": "20261210",
+        "last_date": "20261211",
         "trade_count_matches_portfolio": true,
         "capital_matches_portfolio": true
       },
@@ -303,18 +303,18 @@
       "strategy_id": "sector_rotation",
       "enabled": true,
       "exists": true,
-      "operational_days": 141,
+      "operational_days": 142,
       "capital": {
         "initial_krw": 10000000,
-        "computed_current_krw": 11446608,
+        "computed_current_krw": 11717537,
         "computed_current_source": "sum(daily/<date>/trades.json/total_return_amount) + initial",
-        "portfolio_json_current_krw": 11446608.0
+        "portfolio_json_current_krw": 11717537.0
       },
       "returns_capital_basis": {
-        "cumulative_pct": 14.47,
+        "cumulative_pct": 17.18,
         "best_day_impact_pct": 7.65,
         "worst_day_impact_pct": -3.15,
-        "portfolio_json_cumulative_pct": 14.47,
+        "portfolio_json_cumulative_pct": 17.18,
         "_note": "stock-basis (daily/<date>/summary.json::simulation.total_return) 는 5종목 평균 수익률이라 자본 영향 아님 — 인용 금지"
       },
       "drawdown": {
@@ -322,17 +322,17 @@
         "portfolio_json_max_pct": 18.97
       },
       "trades": {
-        "total_daily_sum": 574,
-        "wins_daily_sum": 250,
-        "losses_daily_sum": 324,
-        "win_rate_pct": 43.55,
-        "portfolio_json_total": 574,
-        "portfolio_json_wins": 250
+        "total_daily_sum": 579,
+        "wins_daily_sum": 254,
+        "losses_daily_sum": 325,
+        "win_rate_pct": 43.87,
+        "portfolio_json_total": 579,
+        "portfolio_json_wins": 254
       },
       "data_health": {
-        "daily_files_count": 141,
+        "daily_files_count": 142,
         "first_date": "20260423",
-        "last_date": "20261210",
+        "last_date": "20261211",
         "trade_count_matches_portfolio": true,
         "capital_matches_portfolio": true
       },
@@ -387,18 +387,18 @@
       "strategy_id": "opening_30min_volume_burst",
       "enabled": true,
       "exists": true,
-      "operational_days": 122,
+      "operational_days": 123,
       "capital": {
         "initial_krw": 10000000,
-        "computed_current_krw": 62381978,
+        "computed_current_krw": 63246624,
         "computed_current_source": "sum(daily/<date>/trades.json/total_return_amount) + initial",
-        "portfolio_json_current_krw": 62381978
+        "portfolio_json_current_krw": 63246624
       },
       "returns_capital_basis": {
-        "cumulative_pct": 523.82,
+        "cumulative_pct": 532.47,
         "best_day_impact_pct": 15.29,
         "worst_day_impact_pct": -3.19,
-        "portfolio_json_cumulative_pct": 523.82,
+        "portfolio_json_cumulative_pct": 532.47,
         "_note": "stock-basis (daily/<date>/summary.json::simulation.total_return) 는 5종목 평균 수익률이라 자본 영향 아님 — 인용 금지"
       },
       "drawdown": {
@@ -406,17 +406,17 @@
         "portfolio_json_max_pct": 7.3
       },
       "trades": {
-        "total_daily_sum": 479,
-        "wins_daily_sum": 236,
-        "losses_daily_sum": 243,
-        "win_rate_pct": 49.27,
-        "portfolio_json_total": 479,
-        "portfolio_json_wins": 236
+        "total_daily_sum": 484,
+        "wins_daily_sum": 239,
+        "losses_daily_sum": 245,
+        "win_rate_pct": 49.38,
+        "portfolio_json_total": 484,
+        "portfolio_json_wins": 239
       },
       "data_health": {
-        "daily_files_count": 122,
+        "daily_files_count": 123,
         "first_date": "20260527",
-        "last_date": "20261210",
+        "last_date": "20261211",
         "trade_count_matches_portfolio": true,
         "capital_matches_portfolio": true
       },
@@ -474,21 +474,21 @@
     },
     "capital_krw": {
       "total": 3000000,
-      "current": 2574719,
-      "used": 2649840,
-      "realized_pnl": -434681,
-      "unrealized_pnl": 9400
+      "current": 2919159,
+      "used": 2623400,
+      "realized_pnl": -126641,
+      "unrealized_pnl": 45800
     },
     "returns": {
-      "cumulative_pct": -14.18,
-      "simple_sum_pct": -112.68,
-      "average_per_trade_pct": -0.26
+      "cumulative_pct": -2.69,
+      "simple_sum_pct": -60.79,
+      "average_per_trade_pct": -0.14
     },
     "trades": {
-      "total": 437,
-      "wins_computed": 116,
+      "total": 438,
+      "wins_computed": 117,
       "losses_computed": 321,
-      "win_rate_pct": 26.5
+      "win_rate_pct": 26.7
     },
     "positions": {
       "active_count": 5,
@@ -497,36 +497,36 @@
           "code": "000990",
           "name": "DB하이텍",
           "entry_date": "2026-12-02",
-          "unrealized_pnl_pct": 2.0,
+          "unrealized_pnl_pct": 6.39,
           "selection_reason": "고점 28.6%"
         },
         {
           "code": "095340",
           "name": "ISC",
           "entry_date": "2026-12-08",
-          "unrealized_pnl_pct": 1.15,
+          "unrealized_pnl_pct": 1.06,
           "selection_reason": "고점 27.7%"
         },
         {
           "code": "180640",
           "name": "한진칼",
           "entry_date": "2026-12-09",
-          "unrealized_pnl_pct": -2.6,
+          "unrealized_pnl_pct": -2.21,
           "selection_reason": "5일 27.3% | 고점 32.7%"
         },
         {
           "code": "006120",
           "name": "SK디스커버리",
           "entry_date": "2026-12-09",
-          "unrealized_pnl_pct": 0.54,
+          "unrealized_pnl_pct": 5.76,
           "selection_reason": "5일 17.3%"
         },
         {
-          "code": "950160",
-          "name": "코오롱티슈진",
+          "code": "087010",
+          "name": "펩트론",
           "entry_date": "2026-12-10",
-          "unrealized_pnl_pct": 0,
-          "selection_reason": "5일 44.8% | 10일 40.9% | 고점 51.5%"
+          "unrealized_pnl_pct": -2.96,
+          "selection_reason": "5일 27.9% | 고점 35.0%"
         }
       ],
       "cooldown_count": 6,
@@ -539,7 +539,7 @@
         "043260": "2026-12-17"
       }
     },
-    "last_updated": "2026-12-10 06:33:58"
+    "last_updated": "2026-12-11 08:22:49"
   },
   "bollinger": {
     "system_name": "Bollinger 스윙",
@@ -550,44 +550,30 @@
       "candidates_pattern": "data/bnf/bollinger_candidates_*.json"
     },
     "trades": {
-      "total": 236,
-      "wins": 156,
-      "losses": 79,
-      "win_rate_pct": 66.1,
-      "total_profit_krw": 4244471
+      "total": 239,
+      "wins": 158,
+      "losses": 80,
+      "win_rate_pct": 66.11,
+      "total_profit_krw": 4256829
     },
     "positions": {
-      "active_count": 3,
+      "active_count": 1,
       "active": [
-        {
-          "code": "007390",
-          "name": "네이처셀",
-          "entry_date": "2026-12-10",
-          "unrealized_pnl_pct": 0,
-          "selection_reason": "BB%B=0.15, RSI=36.9, Vol=1.2x"
-        },
         {
           "code": "175330",
           "name": "JB금융지주",
           "entry_date": "2026-12-10",
-          "unrealized_pnl_pct": 0,
+          "unrealized_pnl_pct": 2.1,
           "selection_reason": "BB%B=0.24, RSI=35.5, Vol=1.0x"
-        },
-        {
-          "code": "373220",
-          "name": "LG에너지솔루션",
-          "entry_date": "2026-12-10",
-          "unrealized_pnl_pct": 0,
-          "selection_reason": "BB%B=0.30, RSI=34.8, Vol=1.2x"
         }
       ]
     },
-    "last_updated": "2026-12-10 06:31:39"
+    "last_updated": "2026-12-11 08:19:53"
   },
   "duplicate_runs": {
     "checked": true,
-    "total_entries": 158,
-    "unique_dates": 153,
+    "total_entries": 159,
+    "unique_dates": 154,
     "duplicates": {
       "20260901": 2,
       "20260929": 2,

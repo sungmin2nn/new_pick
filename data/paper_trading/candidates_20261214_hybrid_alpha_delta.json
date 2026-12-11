@@ -1,0 +1,186 @@
+{
+  "strategy_id": "hybrid_alpha_delta",
+  "strategy_name": "Alpha-Delta 하이브리드",
+  "date": "20261210",
+  "selected_at": "2026-12-11 09:47:55",
+  "count": 5,
+  "candidates": [
+    {
+      "code": "010170",
+      "name": "대한광통신",
+      "price": 16880,
+      "change_pct": 9.82,
+      "score": 65.0,
+      "score_detail": {
+        "alpha_score": 87.9,
+        "delta_score": 0.0,
+        "alpha_norm": 100.0,
+        "delta_norm": 0.0,
+        "alpha_weighted": 65.0,
+        "delta_weighted": 0.0,
+        "overlap_bonus": 0,
+        "source": [
+          "alpha"
+        ]
+      },
+      "rank": 1,
+      "market_cap": 0,
+      "volume": 32468905,
+      "trading_value": 538148144935,
+      "themes": [
+        {
+          "code": "586",
+          "name": "광통신(광케이블/광섬유 등)"
+        },
+        {
+          "code": "373",
+          "name": "5G(5세대 이동통신)"
+        },
+        {
+          "code": "144",
+          "name": "방위산업/전쟁 및 테러"
+        }
+      ]
+    },
+    {
+      "code": "212560",
+      "name": "네오오토",
+      "price": 13720,
+      "change_pct": 15.0,
+      "score": 53.2,
+      "score_detail": {
+        "alpha_score": 72.0,
+        "delta_score": 0.0,
+        "alpha_norm": 81.9,
+        "delta_norm": 0.0,
+        "alpha_weighted": 53.2,
+        "delta_weighted": 0.0,
+        "overlap_bonus": 0,
+        "source": [
+          "alpha"
+        ]
+      },
+      "rank": 2,
+      "market_cap": 0,
+      "volume": 2652678,
+      "trading_value": 35075629260,
+      "themes": [
+        {
+          "code": "27",
+          "name": "자동차부품"
+        },
+        {
+          "code": "227",
+          "name": "전기차"
+        }
+      ]
+    },
+    {
+      "code": "475400",
+      "name": "씨메스로보틱스",
+      "price": 27300,
+      "change_pct": 14.23,
+      "score": 52.1,
+      "score_detail": {
+        "alpha_score": 70.5,
+        "delta_score": 0.0,
+        "alpha_norm": 80.2,
+        "delta_norm": 0.0,
+        "alpha_weighted": 52.1,
+        "delta_weighted": 0.0,
+        "overlap_bonus": 0,
+        "source": [
+          "alpha"
+        ]
+      },
+      "rank": 3,
+      "market_cap": 0,
+      "volume": 1519627,
+      "trading_value": 40704628050,
+      "themes": [
+        {
+          "code": "587",
+          "name": "피지컬 AI/휴머노이드 로봇"
+        },
+        {
+          "code": "99",
+          "name": "지능형로봇/인공지능(AI)"
+        }
+      ]
+    },
+    {
+      "code": "263860",
+      "name": "지니언스",
+      "price": 72100,
+      "change_pct": 7.77,
+      "score": 35.0,
+      "score_detail": {
+        "alpha_score": 0.0,
+        "delta_score": 59.4,
+        "alpha_norm": 0.0,
+        "delta_norm": 100.0,
+        "alpha_weighted": 0.0,
+        "delta_weighted": 35.0,
+        "overlap_bonus": 0,
+        "source": [
+          "delta"
+        ]
+      },
+      "rank": 4,
+      "market_cap": 654639160000,
+      "volume": 6140811,
+      "trading_value": 440143721000,
+      "themes": [
+        {
+          "code": "55",
+          "name": "보안주(정보)"
+        }
+      ]
+    },
+    {
+      "code": "042660",
+      "name": "한화오션",
+      "price": 52600,
+      "change_pct": 2.53,
+      "score": 34.2,
+      "score_detail": {
+        "alpha_score": 0.0,
+        "delta_score": 58.1,
+        "alpha_norm": 0.0,
+        "delta_norm": 97.8,
+        "alpha_weighted": 0.0,
+        "delta_weighted": 34.2,
+        "overlap_bonus": 0,
+        "source": [
+          "delta"
+        ]
+      },
+      "rank": 5,
+      "market_cap": 16117344524400,
+      "volume": 2003978,
+      "trading_value": 104758775200,
+      "themes": [
+        {
+          "code": "144",
+          "name": "방위산업/전쟁 및 테러"
+        },
+        {
+          "code": "30",
+          "name": "조선"
+        }
+      ]
+    }
+  ],
+  "params": {
+    "weight_alpha": 0.65,
+    "weight_delta": 0.35,
+    "overlap_bonus": 10.0,
+    "sub_top_n": 10,
+    "alpha_slot": 3,
+    "delta_slot": 2,
+    "score_normalization": "min-max per-strategy (0~100)",
+    "alpha_strategy": "momentum",
+    "delta_strategy": "theme_policy"
+  },
+  "simulation": null
+}
