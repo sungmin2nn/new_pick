@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-16T12:35:51.681286+09:00",
+  "generated_at": "2026-12-17T03:37:20.473716+09:00",
   "consumer_contract": {
     "rule_1": "이 파일의 숫자만 인용. raw daily/portfolio/trades 파일 직접 인용 금지",
     "rule_2": "단위 명시 필수. capital-basis vs stock-basis 혼동 시 환각",
@@ -14,7 +14,7 @@
       "strategy_id": "momentum",
       "enabled": true,
       "exists": true,
-      "operational_days": 157,
+      "operational_days": 158,
       "capital": {
         "initial_krw": 10000000,
         "computed_current_krw": 105768307,
@@ -41,9 +41,9 @@
         "portfolio_json_wins": 338
       },
       "data_health": {
-        "daily_files_count": 157,
+        "daily_files_count": 158,
         "first_date": "20260409",
-        "last_date": "20261216",
+        "last_date": "20261217",
         "trade_count_matches_portfolio": true,
         "capital_matches_portfolio": true
       },
@@ -180,7 +180,7 @@
       "strategy_id": "frontier_gap",
       "enabled": true,
       "exists": true,
-      "operational_days": 142,
+      "operational_days": 143,
       "capital": {
         "initial_krw": 10000000,
         "computed_current_krw": 90552459,
@@ -207,9 +207,9 @@
         "portfolio_json_wins": 285
       },
       "data_health": {
-        "daily_files_count": 142,
+        "daily_files_count": 143,
         "first_date": "20260423",
-        "last_date": "20261216",
+        "last_date": "20261217",
         "trade_count_matches_portfolio": true,
         "capital_matches_portfolio": true
       },
@@ -303,7 +303,7 @@
       "strategy_id": "sector_rotation",
       "enabled": true,
       "exists": true,
-      "operational_days": 144,
+      "operational_days": 145,
       "capital": {
         "initial_krw": 10000000,
         "computed_current_krw": 11548165,
@@ -330,9 +330,9 @@
         "portfolio_json_wins": 257
       },
       "data_health": {
-        "daily_files_count": 144,
+        "daily_files_count": 145,
         "first_date": "20260423",
-        "last_date": "20261216",
+        "last_date": "20261217",
         "trade_count_matches_portfolio": true,
         "capital_matches_portfolio": true
       },
@@ -387,7 +387,7 @@
       "strategy_id": "opening_30min_volume_burst",
       "enabled": true,
       "exists": true,
-      "operational_days": 125,
+      "operational_days": 126,
       "capital": {
         "initial_krw": 10000000,
         "computed_current_krw": 64992791,
@@ -414,9 +414,9 @@
         "portfolio_json_wins": 244
       },
       "data_health": {
-        "daily_files_count": 125,
+        "daily_files_count": 126,
         "first_date": "20260527",
-        "last_date": "20261216",
+        "last_date": "20261217",
         "trade_count_matches_portfolio": true,
         "capital_matches_portfolio": true
       },
@@ -474,13 +474,13 @@
     },
     "capital_krw": {
       "total": 3000000,
-      "current": 3211499,
+      "current": 3262499,
       "used": 2791900,
       "realized_pnl": 116399,
-      "unrealized_pnl": 95100
+      "unrealized_pnl": 146100
     },
     "returns": {
-      "cumulative_pct": 7.05,
+      "cumulative_pct": 8.75,
       "simple_sum_pct": -19.72,
       "average_per_trade_pct": -0.04
     },
@@ -497,35 +497,35 @@
           "code": "000990",
           "name": "DB하이텍",
           "entry_date": "2026-12-02",
-          "unrealized_pnl_pct": 3.33,
+          "unrealized_pnl_pct": 5.46,
           "selection_reason": "고점 28.6%"
         },
         {
           "code": "131290",
           "name": "티에스이",
           "entry_date": "2026-12-12",
-          "unrealized_pnl_pct": 5.16,
+          "unrealized_pnl_pct": 6.51,
           "selection_reason": "고점 31.7%"
         },
         {
           "code": "347850",
           "name": "디앤디파마텍",
           "entry_date": "2026-12-16",
-          "unrealized_pnl_pct": 2.71,
+          "unrealized_pnl_pct": 2.26,
           "selection_reason": "5일 15.7% | 10일 23.1% | 고점 29.1%"
         },
         {
           "code": "440110",
           "name": "파두",
           "entry_date": "2026-12-16",
-          "unrealized_pnl_pct": 3.3,
+          "unrealized_pnl_pct": 7.13,
           "selection_reason": "고점 28.7%"
         },
         {
           "code": "007810",
           "name": "코리아써키트",
           "entry_date": "2026-12-16",
-          "unrealized_pnl_pct": 2.75,
+          "unrealized_pnl_pct": 5.08,
           "selection_reason": "고점 28.6%"
         }
       ],
@@ -538,7 +538,7 @@
         "180640": "2026-12-18"
       }
     },
-    "last_updated": "2026-12-16 11:34:16"
+    "last_updated": "2026-12-17 02:30:21"
   },
   "bollinger": {
     "system_name": "Bollinger 스윙",
@@ -549,30 +549,30 @@
       "candidates_pattern": "data/bnf/bollinger_candidates_*.json"
     },
     "trades": {
-      "total": 244,
+      "total": 245,
       "wins": 159,
-      "losses": 84,
-      "win_rate_pct": 65.16,
-      "total_profit_krw": 4183979
+      "losses": 85,
+      "win_rate_pct": 64.9,
+      "total_profit_krw": 4182699
     },
     "positions": {
       "active_count": 1,
       "active": [
         {
-          "code": "043260",
-          "name": "성호전자",
+          "code": "088980",
+          "name": "맥쿼리인프라",
           "entry_date": "2026-12-16",
-          "unrealized_pnl_pct": -1.24,
-          "selection_reason": "BB%B=0.15, RSI=37.7, Vol=1.0x"
+          "unrealized_pnl_pct": 0.64,
+          "selection_reason": "BB%B=-0.22, RSI=36.6, Vol=2.4x"
         }
       ]
     },
-    "last_updated": "2026-12-16 11:32:12"
+    "last_updated": "2026-12-17 02:29:21"
   },
   "duplicate_runs": {
     "checked": true,
-    "total_entries": 161,
-    "unique_dates": 156,
+    "total_entries": 162,
+    "unique_dates": 157,
     "duplicates": {
       "20260901": 2,
       "20260929": 2,
