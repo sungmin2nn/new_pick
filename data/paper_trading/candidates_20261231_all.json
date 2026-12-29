@@ -1,0 +1,1292 @@
+{
+  "date": "20261231",
+  "generated_at": "2026-12-30 01:27:51",
+  "strategies": {
+    "largecap_contrarian": {
+      "strategy_id": "largecap_contrarian",
+      "strategy_name": "대형주 역추세",
+      "date": "20261228",
+      "selected_at": "2026-12-30 01:12:26",
+      "count": 0,
+      "candidates": [],
+      "params": {
+        "min_price": 5000,
+        "max_change": -3.0,
+        "min_trading_value": 50,
+        "min_market_cap": 1000000000000,
+        "kospi_drop_threshold": -2.0,
+        "entry_time": "09:30",
+        "weights": {
+          "market_cap": 30,
+          "change_pct": 25,
+          "trading_value": 20,
+          "price_level": 15,
+          "volatility": 10
+        }
+      },
+      "simulation": null
+    },
+    "momentum": {
+      "strategy_id": "momentum",
+      "strategy_name": "모멘텀 추세",
+      "date": "20261228",
+      "selected_at": "2026-12-30 01:12:57",
+      "count": 5,
+      "candidates": [
+        {
+          "code": "480200",
+          "name": "인터엑스",
+          "price": 11790,
+          "change_pct": 9.17,
+          "score": 86.6,
+          "score_detail": {
+            "change_pct": 21.554734721289453,
+            "trading_value": 30.0,
+            "volume_surge": 20,
+            "price_level": 15
+          },
+          "rank": 1,
+          "market_cap": 0,
+          "volume": 14496525,
+          "trading_value": 174371486155
+        },
+        {
+          "code": "032620",
+          "name": "GC메디아이",
+          "price": 4620,
+          "change_pct": 12.68,
+          "score": 75.1,
+          "score_detail": {
+            "change_pct": 29.805238415043654,
+            "trading_value": 17.843434238234728,
+            "volume_surge": 20,
+            "price_level": 7.5
+          },
+          "rank": 2,
+          "market_cap": 0,
+          "volume": 22496137,
+          "trading_value": 103712871541,
+          "themes": [
+            {
+              "code": "175",
+              "name": "의료기기"
+            },
+            {
+              "code": "149",
+              "name": "원격진료/비대면진료(U-Healthcare)"
+            },
+            {
+              "code": "311",
+              "name": "고령화 사회(노인복지)"
+            }
+          ]
+        },
+        {
+          "code": "158430",
+          "name": "아톤",
+          "price": 8970,
+          "change_pct": 9.93,
+          "score": 69.2,
+          "score_detail": {
+            "change_pct": 23.341168569509737,
+            "trading_value": 10.873404397750113,
+            "volume_surge": 20,
+            "price_level": 15
+          },
+          "rank": 3,
+          "market_cap": 0,
+          "volume": 7130032,
+          "trading_value": 63200389480,
+          "themes": [
+            {
+              "code": "426",
+              "name": "양자암호/양자컴퓨팅"
+            },
+            {
+              "code": "55",
+              "name": "보안주(정보)"
+            },
+            {
+              "code": "342",
+              "name": "핀테크(FinTech)"
+            },
+            {
+              "code": "507",
+              "name": "마이데이터"
+            },
+            {
+              "code": "582",
+              "name": "스테이블코인"
+            }
+          ]
+        },
+        {
+          "code": "446840",
+          "name": "지슨",
+          "price": 3510,
+          "change_pct": 14.89,
+          "score": 63.6,
+          "score_detail": {
+            "change_pct": 35.0,
+            "trading_value": 1.1246537683671438,
+            "volume_surge": 20,
+            "price_level": 7.5
+          },
+          "rank": 4,
+          "market_cap": 0,
+          "volume": 1819022,
+          "trading_value": 6536918300,
+          "themes": [
+            {
+              "code": "234",
+              "name": "보안주(물리)"
+            }
+          ]
+        },
+        {
+          "code": "121600",
+          "name": "나노신소재",
+          "price": 89300,
+          "change_pct": 12.9,
+          "score": 63.3,
+          "score_detail": {
+            "change_pct": 30.322364002686363,
+            "trading_value": 5.526362570789893,
+            "volume_surge": 20,
+            "price_level": 7.5
+          },
+          "rank": 5,
+          "market_cap": 0,
+          "volume": 370662,
+          "trading_value": 32121335150,
+          "themes": [
+            {
+              "code": "33",
+              "name": "LED"
+            },
+            {
+              "code": "191",
+              "name": "태양광에너지"
+            },
+            {
+              "code": "9",
+              "name": "OLED(유기 발광 다이오드)"
+            }
+          ]
+        }
+      ],
+      "params": {
+        "min_price": 3000,
+        "min_change": 3.0,
+        "max_change": 15.0,
+        "min_trading_value": 30,
+        "weights": {
+          "change_pct": 35,
+          "trading_value": 30,
+          "volume_surge": 20,
+          "price_level": 15
+        }
+      },
+      "simulation": null
+    },
+    "theme_policy": {
+      "strategy_id": "theme_policy",
+      "strategy_name": "테마/정책",
+      "date": "20261228",
+      "selected_at": "2026-12-30 01:12:58",
+      "count": 5,
+      "candidates": [
+        {
+          "code": "051910",
+          "name": "LG화학",
+          "price": 268000,
+          "change_pct": 2.29,
+          "score": 64.1,
+          "score_detail": {
+            "theme_relevance": 40.0,
+            "change_pct": 5.7,
+            "trading_value": 3.4,
+            "theme_strength": 15.0,
+            "themes": [
+              "제약",
+              "IT 서비스",
+              "코스닥 기술성장기업부",
+              "의료·정밀기기",
+              "코스닥 150 산업재",
+              "코스닥 150 헬스케어",
+              "제약",
+              "코스닥 150 커뮤니케이션서비스",
+              "기타제조",
+              "일반서비스"
+            ]
+          },
+          "rank": 1,
+          "market_cap": 18918747388000,
+          "volume": 144213,
+          "trading_value": 38868023000,
+          "themes": [
+            {
+              "code": "388",
+              "name": "아이폰"
+            },
+            {
+              "code": "567",
+              "name": "밸류업(24년 기업가치 제고계획 발표)"
+            },
+            {
+              "code": "404",
+              "name": "폴더블폰"
+            },
+            {
+              "code": "227",
+              "name": "전기차"
+            },
+            {
+              "code": "9",
+              "name": "OLED(유기 발광 다이오드)"
+            },
+            {
+              "code": "311",
+              "name": "고령화 사회(노인복지)"
+            }
+          ]
+        },
+        {
+          "code": "003670",
+          "name": "포스코퓨처엠",
+          "price": 169000,
+          "change_pct": 0.36,
+          "score": 56.0,
+          "score_detail": {
+            "theme_relevance": 36.0,
+            "change_pct": 0.9,
+            "trading_value": 4.1,
+            "theme_strength": 15.0,
+            "themes": [
+              "제약",
+              "코스닥 기술성장기업부",
+              "의료·정밀기기",
+              "코스닥 150 산업재",
+              "코스닥 150 헬스케어",
+              "제약",
+              "코스닥 150 커뮤니케이션서비스",
+              "기타제조",
+              "일반서비스"
+            ]
+          },
+          "rank": 2,
+          "market_cap": 15031911180000,
+          "volume": 277933,
+          "trading_value": 47463067850,
+          "themes": [
+            {
+              "code": "567",
+              "name": "밸류업(24년 기업가치 제고계획 발표)"
+            }
+          ]
+        },
+        {
+          "code": "009830",
+          "name": "한화솔루션",
+          "price": 22700,
+          "change_pct": 1.79,
+          "score": 25.2,
+          "score_detail": {
+            "theme_relevance": 4.0,
+            "change_pct": 4.5,
+            "trading_value": 4.3,
+            "theme_strength": 12.5,
+            "themes": [
+              "IT 서비스"
+            ]
+          },
+          "rank": 3,
+          "market_cap": 5105060567200,
+          "volume": 2141994,
+          "trading_value": 48944906600,
+          "themes": [
+            {
+              "code": "191",
+              "name": "태양광에너지"
+            },
+            {
+              "code": "595",
+              "name": "우주태양광(페로브스카이트 등)"
+            },
+            {
+              "code": "386",
+              "name": "수소에너지(수소차/연료전지 등)"
+            }
+          ]
+        },
+        {
+          "code": "003230",
+          "name": "삼양식품",
+          "price": 1098000,
+          "change_pct": 1.29,
+          "score": 23.1,
+          "score_detail": {
+            "theme_relevance": 4.0,
+            "change_pct": 3.2,
+            "trading_value": 3.4,
+            "theme_strength": 12.5,
+            "themes": [
+              "IT 서비스"
+            ]
+          },
+          "rank": 4,
+          "market_cap": 8271248274000,
+          "volume": 35679,
+          "trading_value": 39029813500,
+          "themes": [
+            {
+              "code": "113",
+              "name": "음식료업종"
+            },
+            {
+              "code": "571",
+              "name": "밸류업(25년 기업가치 제고계획 발표)"
+            },
+            {
+              "code": "568",
+              "name": "코리아 밸류업 지수(Korea Value-up Index)"
+            }
+          ]
+        },
+        {
+          "code": "259960",
+          "name": "크래프톤",
+          "price": 199100,
+          "change_pct": 1.07,
+          "score": 20.6,
+          "score_detail": {
+            "theme_relevance": 4.0,
+            "change_pct": 2.7,
+            "trading_value": 1.5,
+            "theme_strength": 12.5,
+            "themes": [
+              "IT 서비스"
+            ]
+          },
+          "rank": 5,
+          "market_cap": 9055594619500,
+          "volume": 85432,
+          "trading_value": 17105890000,
+          "themes": [
+            {
+              "code": "568",
+              "name": "코리아 밸류업 지수(Korea Value-up Index)"
+            },
+            {
+              "code": "42",
+              "name": "게임"
+            },
+            {
+              "code": "265",
+              "name": "모바일게임(스마트폰)"
+            }
+          ]
+        }
+      ],
+      "params": {
+        "active_themes": [
+          {
+            "name": "제약",
+            "change_pct": 2.89
+          },
+          {
+            "name": "IT 서비스",
+            "change_pct": 2.4
+          },
+          {
+            "name": "코스닥 기술성장기업부",
+            "change_pct": 1.64
+          },
+          {
+            "name": "의료·정밀기기",
+            "change_pct": 1.62
+          },
+          {
+            "name": "코스닥 150 산업재",
+            "change_pct": 1.38
+          },
+          {
+            "name": "코스닥 150 헬스케어",
+            "change_pct": 1.34
+          },
+          {
+            "name": "제약",
+            "change_pct": 1.1
+          },
+          {
+            "name": "코스닥 150 커뮤니케이션서비스",
+            "change_pct": 0.96
+          },
+          {
+            "name": "기타제조",
+            "change_pct": 0.96
+          },
+          {
+            "name": "일반서비스",
+            "change_pct": 0.84
+          }
+        ],
+        "theme_count": 10,
+        "total_stocks": 108,
+        "weights": {
+          "theme_relevance": 40,
+          "change_pct": 25,
+          "trading_value": 20,
+          "theme_strength": 15
+        }
+      },
+      "simulation": null
+    },
+    "dart_disclosure": {
+      "strategy_id": "dart_disclosure",
+      "strategy_name": "DART 공시",
+      "date": "20261228",
+      "selected_at": "2026-12-30 01:13:00",
+      "count": 0,
+      "candidates": [],
+      "params": {
+        "weights": {
+          "disclosure": 40,
+          "change_pct": 25,
+          "trading_value": 20,
+          "market_cap": 15
+        },
+        "min_market_cap": 100000000000,
+        "max_market_cap": 10000000000000,
+        "min_trading_value": 1000000000
+      },
+      "simulation": null
+    },
+    "frontier_gap": {
+      "strategy_id": "frontier_gap",
+      "strategy_name": "프론티어 갭",
+      "date": "20261228",
+      "selected_at": "2026-12-30 01:13:09",
+      "count": 5,
+      "candidates": [
+        {
+          "code": "108490",
+          "name": "로보티즈",
+          "price": 274000,
+          "change_pct": 3.2015065913371,
+          "score": 71.1,
+          "score_detail": {
+            "gap_pct": 40.0,
+            "volume_surge": 11.134636264929423,
+            "trading_value": 15.0,
+            "price_level": 5.0
+          },
+          "rank": 1,
+          "market_cap": 4203249522000,
+          "volume": 453792,
+          "trading_value": 128602682250,
+          "themes": [
+            {
+              "code": "587",
+              "name": "피지컬 AI/휴머노이드 로봇"
+            },
+            {
+              "code": "505",
+              "name": "로봇(산업용/협동로봇 등)"
+            },
+            {
+              "code": "99",
+              "name": "지능형로봇/인공지능(AI)"
+            }
+          ]
+        },
+        {
+          "code": "086040",
+          "name": "바이오톡스텍",
+          "price": 3335,
+          "change_pct": 2.3006134969325154,
+          "score": 69.8,
+          "score_detail": {
+            "gap_pct": 28.744135691086253,
+            "volume_surge": 35.0,
+            "trading_value": 1.0205628899703605,
+            "price_level": 5.0
+          },
+          "rank": 2,
+          "market_cap": 67583176045,
+          "volume": 2175796,
+          "trading_value": 8749808337,
+          "themes": [
+            {
+              "code": "377",
+              "name": "치매"
+            }
+          ]
+        },
+        {
+          "code": "053300",
+          "name": "한국정보인증",
+          "price": 10200,
+          "change_pct": 2.9263370332996974,
+          "score": 63.4,
+          "score_detail": {
+            "gap_pct": 36.56199916899151,
+            "volume_surge": 8.208469055374593,
+            "trading_value": 8.63182611807461,
+            "price_level": 10
+          },
+          "rank": 3,
+          "market_cap": 397629717300,
+          "volume": 6987796,
+          "trading_value": 74005066100,
+          "themes": [
+            {
+              "code": "426",
+              "name": "양자암호/양자컴퓨팅"
+            },
+            {
+              "code": "348",
+              "name": "삼성페이"
+            },
+            {
+              "code": "55",
+              "name": "보안주(정보)"
+            },
+            {
+              "code": "343",
+              "name": "인터넷은행"
+            },
+            {
+              "code": "342",
+              "name": "핀테크(FinTech)"
+            },
+            {
+              "code": "582",
+              "name": "스테이블코인"
+            }
+          ]
+        },
+        {
+          "code": "173130",
+          "name": "오파스넷",
+          "price": 9400,
+          "change_pct": 3.1833150384193196,
+          "score": 60.6,
+          "score_detail": {
+            "gap_pct": 39.772712597662554,
+            "volume_surge": 10.260586319218241,
+            "trading_value": 0.6082428220504709,
+            "price_level": 10
+          },
+          "rank": 4,
+          "market_cap": 123257143800,
+          "volume": 546457,
+          "trading_value": 5214777225,
+          "themes": [
+            {
+              "code": "373",
+              "name": "5G(5세대 이동통신)"
+            },
+            {
+              "code": "435",
+              "name": "재택근무/스마트워크"
+            },
+            {
+              "code": "17",
+              "name": "SI(시스템통합)"
+            }
+          ]
+        },
+        {
+          "code": "290270",
+          "name": "휴네시온",
+          "price": 5000,
+          "change_pct": 3.0927835051546393,
+          "score": 58.5,
+          "score_detail": {
+            "gap_pct": 38.64160097028502,
+            "volume_surge": 8.930510314875136,
+            "trading_value": 0.8923629576940647,
+            "price_level": 10
+          },
+          "rank": 5,
+          "market_cap": 55724497600,
+          "volume": 1378732,
+          "trading_value": 7650684660,
+          "themes": [
+            {
+              "code": "276",
+              "name": "클라우드 컴퓨팅"
+            },
+            {
+              "code": "435",
+              "name": "재택근무/스마트워크"
+            },
+            {
+              "code": "55",
+              "name": "보안주(정보)"
+            }
+          ]
+        }
+      ],
+      "params": {
+        "gap_min": 2.0,
+        "gap_max": 5.0,
+        "min_price": 3000,
+        "min_trading_value": 50,
+        "volume_surge_mult": 2.0,
+        "weights": {
+          "gap_pct": 40,
+          "volume_surge": 35,
+          "trading_value": 15,
+          "price_level": 10
+        }
+      },
+      "simulation": null
+    },
+    "hybrid_alpha_delta": {
+      "strategy_id": "hybrid_alpha_delta",
+      "strategy_name": "Alpha-Delta 하이브리드",
+      "date": "20261228",
+      "selected_at": "2026-12-30 01:13:43",
+      "count": 5,
+      "candidates": [
+        {
+          "code": "480200",
+          "name": "인터엑스",
+          "price": 11790,
+          "change_pct": 9.17,
+          "score": 65.0,
+          "score_detail": {
+            "alpha_score": 86.6,
+            "delta_score": 0.0,
+            "alpha_norm": 100.0,
+            "delta_norm": 0.0,
+            "alpha_weighted": 65.0,
+            "delta_weighted": 0.0,
+            "overlap_bonus": 0,
+            "source": [
+              "alpha"
+            ]
+          },
+          "rank": 1,
+          "market_cap": 0,
+          "volume": 14496525,
+          "trading_value": 174371486155
+        },
+        {
+          "code": "032620",
+          "name": "GC메디아이",
+          "price": 4620,
+          "change_pct": 12.68,
+          "score": 56.4,
+          "score_detail": {
+            "alpha_score": 75.1,
+            "delta_score": 0.0,
+            "alpha_norm": 86.7,
+            "delta_norm": 0.0,
+            "alpha_weighted": 56.4,
+            "delta_weighted": 0.0,
+            "overlap_bonus": 0,
+            "source": [
+              "alpha"
+            ]
+          },
+          "rank": 2,
+          "market_cap": 0,
+          "volume": 22496137,
+          "trading_value": 103712871541,
+          "themes": [
+            {
+              "code": "175",
+              "name": "의료기기"
+            },
+            {
+              "code": "149",
+              "name": "원격진료/비대면진료(U-Healthcare)"
+            },
+            {
+              "code": "311",
+              "name": "고령화 사회(노인복지)"
+            }
+          ]
+        },
+        {
+          "code": "158430",
+          "name": "아톤",
+          "price": 8970,
+          "change_pct": 9.93,
+          "score": 51.9,
+          "score_detail": {
+            "alpha_score": 69.2,
+            "delta_score": 0.0,
+            "alpha_norm": 79.9,
+            "delta_norm": 0.0,
+            "alpha_weighted": 51.9,
+            "delta_weighted": 0.0,
+            "overlap_bonus": 0,
+            "source": [
+              "alpha"
+            ]
+          },
+          "rank": 3,
+          "market_cap": 0,
+          "volume": 7130032,
+          "trading_value": 63200389480,
+          "themes": [
+            {
+              "code": "426",
+              "name": "양자암호/양자컴퓨팅"
+            },
+            {
+              "code": "55",
+              "name": "보안주(정보)"
+            },
+            {
+              "code": "342",
+              "name": "핀테크(FinTech)"
+            },
+            {
+              "code": "507",
+              "name": "마이데이터"
+            },
+            {
+              "code": "582",
+              "name": "스테이블코인"
+            }
+          ]
+        },
+        {
+          "code": "051910",
+          "name": "LG화학",
+          "price": 268000,
+          "change_pct": 2.29,
+          "score": 35.0,
+          "score_detail": {
+            "alpha_score": 0.0,
+            "delta_score": 64.1,
+            "alpha_norm": 0.0,
+            "delta_norm": 100.0,
+            "alpha_weighted": 0.0,
+            "delta_weighted": 35.0,
+            "overlap_bonus": 0,
+            "source": [
+              "delta"
+            ]
+          },
+          "rank": 4,
+          "market_cap": 18918747388000,
+          "volume": 144213,
+          "trading_value": 38868023000,
+          "themes": [
+            {
+              "code": "388",
+              "name": "아이폰"
+            },
+            {
+              "code": "567",
+              "name": "밸류업(24년 기업가치 제고계획 발표)"
+            },
+            {
+              "code": "404",
+              "name": "폴더블폰"
+            },
+            {
+              "code": "227",
+              "name": "전기차"
+            },
+            {
+              "code": "9",
+              "name": "OLED(유기 발광 다이오드)"
+            },
+            {
+              "code": "311",
+              "name": "고령화 사회(노인복지)"
+            }
+          ]
+        },
+        {
+          "code": "003670",
+          "name": "포스코퓨처엠",
+          "price": 169000,
+          "change_pct": 0.36,
+          "score": 30.6,
+          "score_detail": {
+            "alpha_score": 0.0,
+            "delta_score": 56.0,
+            "alpha_norm": 0.0,
+            "delta_norm": 87.4,
+            "alpha_weighted": 0.0,
+            "delta_weighted": 30.6,
+            "overlap_bonus": 0,
+            "source": [
+              "delta"
+            ]
+          },
+          "rank": 5,
+          "market_cap": 15031911180000,
+          "volume": 277933,
+          "trading_value": 47463067850,
+          "themes": [
+            {
+              "code": "567",
+              "name": "밸류업(24년 기업가치 제고계획 발표)"
+            }
+          ]
+        }
+      ],
+      "params": {
+        "weight_alpha": 0.65,
+        "weight_delta": 0.35,
+        "overlap_bonus": 10.0,
+        "sub_top_n": 10,
+        "alpha_slot": 3,
+        "delta_slot": 2,
+        "score_normalization": "min-max per-strategy (0~100)",
+        "alpha_strategy": "momentum",
+        "delta_strategy": "theme_policy"
+      },
+      "simulation": null
+    },
+    "squeeze_play_kospi_v6": {
+      "strategy_id": "squeeze_play_kospi_v6",
+      "strategy_name": "스퀴즈 플레이 KOSPI v6",
+      "date": "20261228",
+      "selected_at": "2026-12-30 01:20:58",
+      "count": 0,
+      "candidates": [],
+      "params": {
+        "universe_market": "KOSPI",
+        "universe_size": 53,
+        "ma200_filter": true,
+        "squeeze_filter": true,
+        "squeeze_max_spread_pct": 10.0,
+        "bb_period": 20,
+        "percent_b_max": 0.2,
+        "ma200_period": 200,
+        "recommended_holding_days": 5
+      },
+      "simulation": null
+    },
+    "squeeze_play_kosdaq_v5": {
+      "strategy_id": "squeeze_play_kosdaq_v5",
+      "strategy_name": "스퀴즈 플레이 KOSDAQ v5",
+      "date": "20261228",
+      "selected_at": "2026-12-30 01:26:59",
+      "count": 1,
+      "candidates": [
+        {
+          "code": "064290",
+          "name": "인텍플러스",
+          "price": 38750,
+          "change_pct": 0.39,
+          "score": 16.45,
+          "score_detail": {
+            "percent_b": 0.1337,
+            "spread_pct": 12.48,
+            "ma200_rising": true,
+            "is_positive_candle": true,
+            "recommended_holding_days": 5,
+            "variant_id": "squeeze_play_kosdaq_v5"
+          },
+          "rank": 1,
+          "market_cap": 0,
+          "volume": 115960,
+          "trading_value": 4497402825,
+          "themes": [
+            {
+              "code": "12",
+              "name": "반도체 장비"
+            }
+          ]
+        }
+      ],
+      "params": {
+        "universe_market": "KOSDAQ",
+        "universe_size": 35,
+        "ma200_filter": false,
+        "squeeze_filter": true,
+        "squeeze_max_spread_pct": 15.0,
+        "bb_period": 20,
+        "percent_b_max": 0.2,
+        "ma200_period": 200,
+        "recommended_holding_days": 5
+      },
+      "simulation": null
+    },
+    "sector_rotation": {
+      "strategy_id": "sector_rotation",
+      "strategy_name": "섹터 로테이션 (KOSPI 업종)",
+      "date": "20261228",
+      "selected_at": "2026-12-30 01:26:59",
+      "count": 5,
+      "candidates": [
+        {
+          "code": "229640",
+          "name": "LS에코에너지",
+          "price": 54800,
+          "change_pct": 21.78,
+          "score": 68.11,
+          "score_detail": {
+            "sector_strength": 27.09,
+            "stock_momentum": 30.0,
+            "market_cap_rank": 0.42,
+            "volume_surge": 10.6
+          },
+          "rank": 1,
+          "market_cap": 1678243369200,
+          "volume": 3040339,
+          "trading_value": 162441171950,
+          "themes": [
+            {
+              "code": "178",
+              "name": "전선"
+            },
+            {
+              "code": "123",
+              "name": "전력설비"
+            },
+            {
+              "code": "373",
+              "name": "5G(5세대 이동통신)"
+            },
+            {
+              "code": "111",
+              "name": "지주사"
+            },
+            {
+              "code": "188",
+              "name": "풍력에너지"
+            }
+          ]
+        },
+        {
+          "code": "068270",
+          "name": "셀트리온",
+          "price": 222000,
+          "change_pct": 4.72,
+          "score": 57.53,
+          "score_detail": {
+            "sector_strength": 27.09,
+            "stock_momentum": 6.5,
+            "market_cap_rank": 12.88,
+            "volume_surge": 11.06
+          },
+          "rank": 2,
+          "market_cap": 51532679958000,
+          "volume": 766118,
+          "trading_value": 169482601250,
+          "themes": [
+            {
+              "code": "571",
+              "name": "밸류업(25년 기업가치 제고계획 발표)"
+            }
+          ]
+        },
+        {
+          "code": "373220",
+          "name": "LG에너지솔루션",
+          "price": 342000,
+          "change_pct": 1.03,
+          "score": 52.44,
+          "score_detail": {
+            "sector_strength": 27.09,
+            "stock_momentum": 1.42,
+            "market_cap_rank": 20.0,
+            "volume_surge": 3.93
+          },
+          "rank": 3,
+          "market_cap": 80028000000000,
+          "volume": 176028,
+          "trading_value": 60242120000,
+          "themes": [
+            {
+              "code": "567",
+              "name": "밸류업(24년 기업가치 제고계획 발표)"
+            },
+            {
+              "code": "329",
+              "name": "전력저장장치(ESS)"
+            },
+            {
+              "code": "227",
+              "name": "전기차"
+            }
+          ]
+        },
+        {
+          "code": "0126Z0",
+          "name": "삼성에피스홀딩스",
+          "price": 449000,
+          "change_pct": 9.11,
+          "score": 47.93,
+          "score_detail": {
+            "sector_strength": 27.09,
+            "stock_momentum": 12.55,
+            "market_cap_rank": 2.79,
+            "volume_surge": 5.5
+          },
+          "rank": 4,
+          "market_cap": 11172489001000,
+          "volume": 190399,
+          "trading_value": 84319822500,
+          "themes": [
+            {
+              "code": "111",
+              "name": "지주사"
+            }
+          ]
+        },
+        {
+          "code": "064400",
+          "name": "LG씨엔에스",
+          "price": 106100,
+          "change_pct": 1.24,
+          "score": 46.37,
+          "score_detail": {
+            "sector_strength": 27.09,
+            "stock_momentum": 1.71,
+            "market_cap_rank": 2.57,
+            "volume_surge": 15.0
+          },
+          "rank": 5,
+          "market_cap": 10279599082800,
+          "volume": 2161295,
+          "trading_value": 229779546300,
+          "themes": [
+            {
+              "code": "392",
+              "name": "스마트팩토리(스마트공장)"
+            },
+            {
+              "code": "276",
+              "name": "클라우드 컴퓨팅"
+            },
+            {
+              "code": "17",
+              "name": "SI(시스템통합)"
+            },
+            {
+              "code": "582",
+              "name": "스테이블코인"
+            }
+          ]
+        }
+      ],
+      "params": {
+        "top_sectors": 5,
+        "stocks_per_sector": 3,
+        "min_price": 3000,
+        "min_market_cap": 100000000000,
+        "min_trading_value": 5000000000,
+        "min_change_pct": 0.5,
+        "weights": {
+          "sector_strength": 35,
+          "stock_momentum": 30,
+          "market_cap_rank": 20,
+          "volume_surge": 15
+        }
+      },
+      "simulation": null
+    },
+    "foreign_flow_momentum": {
+      "strategy_id": "foreign_flow_momentum",
+      "strategy_name": "외국인 수급 모멘텀",
+      "date": "20261228",
+      "selected_at": "2026-12-30 01:27:49",
+      "count": 0,
+      "candidates": [],
+      "params": {
+        "pool_size": 100,
+        "lookback_days": 5,
+        "consecutive_days": 3,
+        "min_market_cap": 200000000000,
+        "min_trading_value": 10000000000,
+        "weights": {
+          "foreign_consistency": 35,
+          "foreign_magnitude": 30,
+          "price_momentum": 20,
+          "trading_value": 15
+        }
+      },
+      "simulation": null
+    },
+    "opening_30min_volume_burst": {
+      "strategy_id": "opening_30min_volume_burst",
+      "strategy_name": "개장 30분 거래대금 폭발 (한국 골든타임)",
+      "date": "20261228",
+      "selected_at": "2026-12-30 01:27:51",
+      "count": 5,
+      "candidates": [
+        {
+          "code": "024060",
+          "name": "흥구석유",
+          "price": 9750,
+          "change_pct": 3.17,
+          "score": 64.08,
+          "score_detail": {
+            "volume_surge": 45.0,
+            "price_momentum": 4.37,
+            "absolute_value": 4.71,
+            "price_level": 10
+          },
+          "rank": 1,
+          "market_cap": 146250000000,
+          "volume": 5162959,
+          "trading_value": 57075707815,
+          "themes": [
+            {
+              "code": "600",
+              "name": "주유소"
+            },
+            {
+              "code": "527",
+              "name": "윤활유"
+            },
+            {
+              "code": "177",
+              "name": "LPG(액화석유가스)"
+            }
+          ]
+        },
+        {
+          "code": "060720",
+          "name": "KH바텍",
+          "price": 18730,
+          "change_pct": 15.12,
+          "score": 59.52,
+          "score_detail": {
+            "volume_surge": 13.7,
+            "price_momentum": 20.83,
+            "absolute_value": 15.0,
+            "price_level": 10
+          },
+          "rank": 2,
+          "market_cap": 443478488660,
+          "volume": 9611778,
+          "trading_value": 181725431440,
+          "themes": [
+            {
+              "code": "279",
+              "name": "스마트폰"
+            },
+            {
+              "code": "505",
+              "name": "로봇(산업용/협동로봇 등)"
+            },
+            {
+              "code": "404",
+              "name": "폴더블폰"
+            },
+            {
+              "code": "393",
+              "name": "갤럭시 부품주"
+            }
+          ]
+        },
+        {
+          "code": "229640",
+          "name": "LS에코에너지",
+          "price": 54800,
+          "change_pct": 21.78,
+          "score": 56.57,
+          "score_detail": {
+            "volume_surge": 8.16,
+            "price_momentum": 30.0,
+            "absolute_value": 13.41,
+            "price_level": 5.0
+          },
+          "rank": 3,
+          "market_cap": 1678243369200,
+          "volume": 3040339,
+          "trading_value": 162441171950,
+          "themes": [
+            {
+              "code": "178",
+              "name": "전선"
+            },
+            {
+              "code": "123",
+              "name": "전력설비"
+            },
+            {
+              "code": "373",
+              "name": "5G(5세대 이동통신)"
+            },
+            {
+              "code": "111",
+              "name": "지주사"
+            },
+            {
+              "code": "188",
+              "name": "풍력에너지"
+            }
+          ]
+        },
+        {
+          "code": "032620",
+          "name": "GC메디아이",
+          "price": 4620,
+          "change_pct": 12.68,
+          "score": 53.83,
+          "score_detail": {
+            "volume_surge": 17.8,
+            "price_momentum": 17.47,
+            "absolute_value": 8.56,
+            "price_level": 10
+          },
+          "rank": 4,
+          "market_cap": 241150782180,
+          "volume": 22496137,
+          "trading_value": 103712871541,
+          "themes": [
+            {
+              "code": "175",
+              "name": "의료기기"
+            },
+            {
+              "code": "149",
+              "name": "원격진료/비대면진료(U-Healthcare)"
+            },
+            {
+              "code": "311",
+              "name": "고령화 사회(노인복지)"
+            }
+          ]
+        },
+        {
+          "code": "004560",
+          "name": "현대비앤지스틸",
+          "price": 14460,
+          "change_pct": 19.7,
+          "score": 51.92,
+          "score_detail": {
+            "volume_surge": 10.95,
+            "price_momentum": 27.13,
+            "absolute_value": 3.84,
+            "price_level": 10
+          },
+          "rank": 5,
+          "market_cap": 218039607060,
+          "volume": 3232959,
+          "trading_value": 46498286350
+        }
+      ],
+      "params": {
+        "value_surge_min": 3.0,
+        "price_up_min_pct": 1.5,
+        "min_price": 2000,
+        "min_market_cap": 50000000000,
+        "min_trading_value": 5000000000,
+        "history_days": 7,
+        "weights": {
+          "volume_surge": 45,
+          "price_momentum": 30,
+          "absolute_value": 15,
+          "price_level": 10
+        }
+      },
+      "simulation": null
+    }
+  }
+}

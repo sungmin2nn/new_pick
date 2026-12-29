@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-29T03:16:03.439204+09:00",
+  "generated_at": "2026-12-30T01:27:52.987936+09:00",
   "consumer_contract": {
     "rule_1": "이 파일의 숫자만 인용. raw daily/portfolio/trades 파일 직접 인용 금지",
     "rule_2": "단위 명시 필수. capital-basis vs stock-basis 혼동 시 환각",
@@ -14,7 +14,7 @@
       "strategy_id": "momentum",
       "enabled": true,
       "exists": true,
-      "operational_days": 163,
+      "operational_days": 164,
       "capital": {
         "initial_krw": 10000000,
         "computed_current_krw": 111888696,
@@ -41,9 +41,9 @@
         "portfolio_json_wins": 345
       },
       "data_health": {
-        "daily_files_count": 163,
+        "daily_files_count": 164,
         "first_date": "20260409",
-        "last_date": "20261229",
+        "last_date": "20261230",
         "trade_count_matches_portfolio": true,
         "capital_matches_portfolio": true
       },
@@ -180,7 +180,7 @@
       "strategy_id": "frontier_gap",
       "enabled": true,
       "exists": true,
-      "operational_days": 148,
+      "operational_days": 149,
       "capital": {
         "initial_krw": 10000000,
         "computed_current_krw": 96036158,
@@ -207,9 +207,9 @@
         "portfolio_json_wins": 291
       },
       "data_health": {
-        "daily_files_count": 148,
+        "daily_files_count": 149,
         "first_date": "20260423",
-        "last_date": "20261229",
+        "last_date": "20261230",
         "trade_count_matches_portfolio": true,
         "capital_matches_portfolio": true
       },
@@ -303,7 +303,7 @@
       "strategy_id": "sector_rotation",
       "enabled": true,
       "exists": true,
-      "operational_days": 150,
+      "operational_days": 151,
       "capital": {
         "initial_krw": 10000000,
         "computed_current_krw": 11874325,
@@ -330,9 +330,9 @@
         "portfolio_json_wins": 266
       },
       "data_health": {
-        "daily_files_count": 150,
+        "daily_files_count": 151,
         "first_date": "20260423",
-        "last_date": "20261229",
+        "last_date": "20261230",
         "trade_count_matches_portfolio": true,
         "capital_matches_portfolio": true
       },
@@ -387,7 +387,7 @@
       "strategy_id": "opening_30min_volume_burst",
       "enabled": true,
       "exists": true,
-      "operational_days": 131,
+      "operational_days": 132,
       "capital": {
         "initial_krw": 10000000,
         "computed_current_krw": 68413070,
@@ -414,9 +414,9 @@
         "portfolio_json_wins": 250
       },
       "data_health": {
-        "daily_files_count": 131,
+        "daily_files_count": 132,
         "first_date": "20260527",
-        "last_date": "20261229",
+        "last_date": "20261230",
         "trade_count_matches_portfolio": true,
         "capital_matches_portfolio": true
       },
@@ -474,45 +474,59 @@
     },
     "capital_krw": {
       "total": 3000000,
-      "current": 3381840,
-      "used": 1746730,
-      "realized_pnl": 316800,
-      "unrealized_pnl": 65040
+      "current": 3455320,
+      "used": 2854880,
+      "realized_pnl": 387750,
+      "unrealized_pnl": 67570
     },
     "returns": {
-      "cumulative_pct": 12.73,
-      "simple_sum_pct": 15.3,
-      "average_per_trade_pct": 0.03
+      "cumulative_pct": 15.18,
+      "simple_sum_pct": 27.34,
+      "average_per_trade_pct": 0.06
     },
     "trades": {
-      "total": 454,
-      "wins_computed": 125,
+      "total": 455,
+      "wins_computed": 126,
       "losses_computed": 329,
-      "win_rate_pct": 27.5
+      "win_rate_pct": 27.7
     },
     "positions": {
-      "active_count": 3,
+      "active_count": 5,
       "active": [
         {
           "code": "263750",
           "name": "펄어비스",
           "entry_date": "2026-12-18",
-          "unrealized_pnl_pct": 1.23,
+          "unrealized_pnl_pct": 2.82,
           "selection_reason": "5일 18.3%"
         },
         {
           "code": "078930",
           "name": "GS",
           "entry_date": "2026-12-23",
-          "unrealized_pnl_pct": 0.86,
+          "unrealized_pnl_pct": 3.28,
           "selection_reason": "10일 25.0% | 고점 26.4%"
         },
         {
           "code": "328130",
           "name": "루닛",
-          "entry_date": "2026-12-25",
-          "unrealized_pnl_pct": 8.97,
-          "selection_reason": "5일 27.5% | 10일 20.1% | 고점 34.1%"
+          "entry_date": "2026-12-29",
+          "unrealized_pnl_pct": 2.18,
+          "selection_reason": "5일 24.2% | 고점 28.2%"
+        },
+        {
+          "code": "377300",
+          "name": "카카오페이",
+          "entry_date": "2026-12-29",
+          "unrealized_pnl_pct": 2.36,
+          "selection_reason": "고점 27.3%"
+        },
+        {
+          "code": "095340",
+          "name": "ISC",
+          "entry_date": "2026-12-29",
+          "unrealized_pnl_pct": 1.12,
+          "selection_reason": "고점 26.4%"
         }
       ],
       "cooldown_count": 6,
@@ -525,7 +539,7 @@
         "000990": "2027-01-05"
       }
     },
-    "last_updated": "2026-12-29 02:09:17"
+    "last_updated": "2026-12-30 00:21:47"
   },
   "bollinger": {
     "system_name": "Bollinger 스윙",
@@ -536,11 +550,11 @@
       "candidates_pattern": "data/bnf/bollinger_candidates_*.json"
     },
     "trades": {
-      "total": 260,
-      "wins": 170,
+      "total": 262,
+      "wins": 172,
       "losses": 89,
-      "win_rate_pct": 65.38,
-      "total_profit_krw": 4277949
+      "win_rate_pct": 65.65,
+      "total_profit_krw": 4384899
     },
     "positions": {
       "active_count": 3,
@@ -549,31 +563,31 @@
           "code": "279570",
           "name": "케이뱅크",
           "entry_date": "2026-12-21",
-          "unrealized_pnl_pct": -2.21,
+          "unrealized_pnl_pct": -0.21,
           "selection_reason": "BB%B=-0.03, RSI=30.7, Vol=1.6x"
         },
         {
           "code": "026960",
           "name": "동서",
           "entry_date": "2026-12-24",
-          "unrealized_pnl_pct": -0.8,
+          "unrealized_pnl_pct": -1.8,
           "selection_reason": "BB%B=0.16, RSI=34.8, Vol=5.1x"
         },
         {
-          "code": "006400",
-          "name": "삼성SDI",
-          "entry_date": "2026-12-29",
+          "code": "328130",
+          "name": "루닛",
+          "entry_date": "2026-12-30",
           "unrealized_pnl_pct": 0,
-          "selection_reason": "BB%B=0.01, RSI=39.2, Vol=1.1x"
+          "selection_reason": "BB%B=-0.00, RSI=37.2, Vol=2.7x"
         }
       ]
     },
-    "last_updated": "2026-12-29 02:07:17"
+    "last_updated": "2026-12-30 00:19:51"
   },
   "duplicate_runs": {
     "checked": true,
-    "total_entries": 169,
-    "unique_dates": 162,
+    "total_entries": 170,
+    "unique_dates": 163,
     "duplicates": {
       "20260901": 2,
       "20260929": 2,
